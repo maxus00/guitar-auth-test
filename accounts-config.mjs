@@ -1,0 +1,1 @@
+export const accountsConfig=Object.freeze({"enabled":false,"privateStage":true,"erasureEnabled":false,"projectRef":"qibhfcnxuyvyhnjkbqxv","projectUrl":"https://qibhfcnxuyvyhnjkbqxv.supabase.co","publishableKey":"sb_publishable_tkLRarc2DqTxGYSJ4q36Jw_s1s0NKC_","canonicalOrigin":"https://guitar-auth-test.maxus00labs.pl","canonicalPath":"/"});
