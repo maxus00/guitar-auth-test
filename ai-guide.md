@@ -1,4 +1,4 @@
-# 31.0.2 TEST — wyłącznie fikcyjne dane
+# 31.0.3 TEST — wyłącznie fikcyjne dane
 
 # Moja Gitara — instrukcja specyfikacji dla człowieka i AI
 
@@ -28,12 +28,12 @@ Moja Gitara jest narzędziem muzycznym i prywatną kartoteką instrumentów. Do 
 
 Wersja schematu `guitar-ai-spec-v1`; plik maksymalnie 256 KiB. W tej wersji AI nie łączy się z kontem, serwerami aplikacji ani z kontaktami.
 
-## 31.0.2 TEST
+## 31.0.3 TEST
 Style: jazz, blues-rock, pop, rock, hard rock, metal i alternatywa. Schematy to ogólne ćwiczenia harmoniczne bez melodii utworów. Wybierz styl w panelu Style muzyczne lub Konfigurator podkładu, następnie tonikę i schemat. Podgląd konfiguratora jest bez dźwięku. Nie odtwarza utworów. Tryb Pro włącza dodatkowe regulacje nagrywania i precyzyjnej korekty; wszystkie moduły pozostają dostępne. Włączone ustawienie zaawansowane pozostaje widoczne również po wyłączeniu Pro. Nie importuj prywatnych danych do TEST.
 
 Tabulatura TEST: wklej lub wczytaj własny, legalnie posiadany tekst sześciu linii. Podgląd wybranego zakresu kolumn działa lokalnie i bez odtwarzania dźwięku; aplikacja nie pobiera utworów, nie przepisuje nut ani nie ustala automatycznie postępu gry. Oryginał pozostaje bez zmian.
 
-## Instrukcja użytkowa dla asystenta AI – zakres 31.0.2 TEST
+## Instrukcja użytkowa dla asystenta AI – zakres 31.0.3 TEST
 
 Jesteś przewodnikiem funkcji aplikacji, nie twórcą repertuaru. Najpierw zapytaj, co użytkownik chce zrobić, jaki widzi moduł i czy jest to tryb TEST. Używaj dokładnych nazw przycisków. Nie obiecuj funkcji niewidocznych w tej wersji, nie zalecaj odinstalowania aplikacji ani usuwania danych przeglądarki. Dane i nagrania użytkownika nie są automatycznie dostępne dla AI.
 
@@ -50,5 +50,7 @@ Jesteś przewodnikiem funkcji aplikacji, nie twórcą repertuaru. Najpierw zapyt
 ### Tuner
 W kompaktowym widoku po zwykłym otwarciu domyślnie widoczny jest Tuner. W obu menu stoi na pierwszym miejscu. Kliknij „Uruchom tuner”, aby świadomie włączyć mikrofon. Przejście do innego modułu w trybie kompaktowym kończy strojenie; zapisany tryb pełny oraz jawne odnośniki do modułów nadal działają.
 
-## Układ 31.0.2 TEST
+## Układ 31.0.3 TEST
 Moje konto jest widoczne u góry. Status synchronizacji znajduje się bezpośrednio pod nagłówkiem, przed danymi konta. Panele są widoczne w obu trybach, Tuner jest pierwszy. Przyciski ustawień i potwierdzania synchronizacji zachowują dotychczasowe zasady.
+
+Główne panele nawigacji mają wspólną wysokość minimum 56 px (równe wiersze z możliwością powiększenia przy dużym tekście), odstępy 8 px. Dodatkowe narzędzie pomocy pozostaje po panelach. Pozostałe przyciski pozostają bez zmian.
