@@ -2,8 +2,8 @@
 <html lang="pl" class="origin-blocked">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>31.0.6 TEST • Moja Gitara</title>
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-TKbMKjxAlshmvLG5VlFWWhglukrjZ689b6k/47ZhY1Y=' 'sha256-Rl3YDFlY7bmi3nXjU1bc+BVZPBTr6735quME9FV8gec=' 'sha256-/FBM34H8ZRz2E14KVtm26QQjepovsBRuDUnI69Lw2PI='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob: data:; worker-src 'self' blob:; manifest-src 'self'; connect-src https://qibhfcnxuyvyhnjkbqxv.supabase.co; base-uri 'none'; form-action 'none'">
+<title>31.0.7 TEST • Moja Gitara</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-TKbMKjxAlshmvLG5VlFWWhglukrjZ689b6k/47ZhY1Y=' 'sha256-jws5U6nIMWGPpcoO0g9KxqydZCIL9bxlkVMAvr+ecOA=' 'sha256-/FBM34H8ZRz2E14KVtm26QQjepovsBRuDUnI69Lw2PI='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob: data:; worker-src 'self' blob:; manifest-src 'self'; connect-src https://qibhfcnxuyvyhnjkbqxv.supabase.co; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#0b1220">
@@ -576,12 +576,19 @@ body:not([data-pro="true"]) [data-pro-advanced]:not([data-pro-active]){display:n
 #rhythms #rhythmStatus{margin:0 0 var(--guitar-control-gap);min-width:0;overflow-wrap:anywhere}
 @media (max-width:480px){#rhythms .rhythm-primary-actions>button{padding:9px 8px}}
 @media (max-width:360px){#rhythms .rhythm-primary-actions{grid-template-columns:minmax(0,1fr)}}
+
+#backing .backing-primary-actions{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:var(--guitar-control-gap);max-width:560px;margin:12px 0 var(--guitar-control-gap)}
+#backing .backing-primary-actions>button{min-height:56px;font-weight:650;min-width:0;white-space:normal;overflow-wrap:anywhere;border-radius:12px}
+#backing #backPreview:not(:disabled){background:#39d8a4;color:#082b20;border-color:#39d8a4;font-weight:800}
+#backing #backStop{background:#1a2a41;color:var(--text);border:1px solid var(--muted)}
+#backing #backPreview:disabled,#backing #backStop:disabled{opacity:.55;cursor:not-allowed}
+@media(max-width:360px){#backing .backing-primary-actions{grid-template-columns:1fr}}
 </style>
 
 </head>
 <body><section id="origin-warning" role="alert"><h1>Moja Gitara</h1><p>To nie jest bezpieczny adres programu. Nic nie odczytano ani nie zapisano w pamięci aplikacji. Otwórz właściwy adres:</p><p><a href="https://guitar-auth-test.maxus00labs.pl/" rel="noreferrer">https://guitar-auth-test.maxus00labs.pl/</a></p><p>To odseparowany test; nie importuj danych prywatnych.</p></section><script>
 if(globalThis.location?.origin==="https://guitar-auth-test.maxus00labs.pl"&&globalThis.location?.pathname==="/"){document.documentElement.classList.remove("origin-blocked");const link=document.querySelector('[data-isolated-manifest]');if(link)link.setAttribute('href','./manifest.webmanifest');}
-</script><section id="origin-move" role="note" style="border:2px solid var(--gold);padding:12px"><strong>31.0.6 TEST — tylko fikcyjne dane</strong><p>Odseparowany TEST o własnej pamięci. Nie importuj prywatnej kartoteki ani nagrań osobistych. Wersja produkcyjna i jej dane pozostają bez zmian. PRYWATNY TEST HTTPS. Układ konta i paneli ujednolicony z pozostałymi aplikacjami. Przełącznik Pro do sprawdzenia.</p></section><header class="guitar-topbar"><div class="guitar-header-title"><div class="guitar-brand"><img class="guitar-app-icon" src="./icon-192.png" width="48" height="48" alt=""><div class="guitar-header-copy"><h1>Moja Gitara<span class="guitar-title-dot" aria-hidden="true">.</span></h1><p class="subtext guitar-header-tagline">GITARA / TEORIA W PRAKTYCE</p><p class="guitar-header-version">Wersja 31.0.6 TEST</p></div></div><div class="guitar-header-actions"><button id="proToggle" type="button" aria-pressed="false" aria-describedby="proStatus">Pro: wył.</button><a id="guitarHeaderHelp" href="#manual">? Instrukcja</a><button type="button" id="guitarAccountToggle" aria-controls="guitarAccountMenu" aria-expanded="false">Moje konto</button><button id="guitarAppUpdateCheck" type="button" disabled>Sprawdź aktualizację</button></div></div><p class="header-intro">Wybierz tonację, zobacz jej rodzinę akordów i znajdź odpowiednie dźwięki na gryfie. Zrozum zasady zamiast uczyć się tabel na pamięć.</p></header>
+</script><section id="origin-move" role="note" style="border:2px solid var(--gold);padding:12px"><strong>31.0.7 TEST — tylko fikcyjne dane</strong><p>Odseparowany TEST o własnej pamięci. Nie importuj prywatnej kartoteki ani nagrań osobistych. Wersja produkcyjna i jej dane pozostają bez zmian. PRYWATNY TEST HTTPS. Układ konta i paneli ujednolicony z pozostałymi aplikacjami. Przełącznik Pro do sprawdzenia.</p></section><header class="guitar-topbar"><div class="guitar-header-title"><div class="guitar-brand"><img class="guitar-app-icon" src="./icon-192.png" width="48" height="48" alt=""><div class="guitar-header-copy"><h1>Moja Gitara<span class="guitar-title-dot" aria-hidden="true">.</span></h1><p class="subtext guitar-header-tagline">GITARA / TEORIA W PRAKTYCE</p><p class="guitar-header-version">Wersja 31.0.7 TEST</p></div></div><div class="guitar-header-actions"><button id="proToggle" type="button" aria-pressed="false" aria-describedby="proStatus">Pro: wył.</button><a id="guitarHeaderHelp" href="#manual">? Instrukcja</a><button type="button" id="guitarAccountToggle" aria-controls="guitarAccountMenu" aria-expanded="false">Moje konto</button><button id="guitarAppUpdateCheck" type="button" disabled>Sprawdź aktualizację</button></div></div><p class="header-intro">Wybierz tonację, zobacz jej rodzinę akordów i znajdź odpowiednie dźwięki na gryfie. Zrozum zasady zamiast uczyć się tabel na pamięć.</p></header>
 <main>
 <p id="proStatus" class="guitar-pro-status" role="status" aria-live="polite">TRYB STANDARDOWY — podstawowe opcje</p>
 <section id="guitarAppUpdate" class="guitar-app-update" aria-label="Aktualizacja programu" hidden>
@@ -595,7 +602,7 @@ if(globalThis.location?.origin==="https://guitar-auth-test.maxus00labs.pl"&&glob
 <div id="guitarSyncOverview"><p id="guitarSyncOverviewText" hidden>Gość · dane na tym urządzeniu</p><p id="guitarAccountStorageWarning" role="status" hidden></p><button id="guitarSyncOverviewAction" type="button" hidden>Rozwiąż konflikty synchronizacji</button></div>
 <details class="guitar-account-test-note"><summary>Zakres synchronizacji i prywatność</summary><p>Dostęp tylko dla zatwierdzonych testerów; logowanie dostępne tylko za zgodą i dla zatwierdzonych testerów. Nie używaj prawdziwej kartoteki. Synchronizacja obejmuje wyłącznie podstawowe dane techniczne i ustawienia, nie notatki, numery seryjne, zakup, właściciela, pliki ani nagrania.</p></details></section>
 <details class="manual-panel" id="manual">
- <summary><span class="manual-icon" aria-hidden="true">?</span> Instrukcja i udostępnianie <span class="manual-version">v31.0.6 · PRYWATNY TEST HTTPS</span></summary>
+ <summary><span class="manual-icon" aria-hidden="true">?</span> Instrukcja i udostępnianie <span class="manual-version">v31.0.7 · PRYWATNY TEST HTTPS</span></summary>
  <div class="manual-body">
   <h2>Jak korzystać z aplikacji</h2><p>Ćwicz bez logowania lub użyj prywatnej kartoteki. W trybie gościa instrumenty zapisują się na tym urządzeniu; przeglądarka może usunąć pamięć witryny, dlatego dodatkowa kopia JSON jest dostępna w „Zaawansowane”. Po zweryfikowanym logowaniu kartoteka oraz ustawienia ćwiczeń synchronizują się automatycznie. Przed przeniesieniem danych gościa wybierz je świadomie. Na karcie instrumentu „Udostępnij specyfikację” pozwala wybrać odbiorcę, podając e-mail lub kontakt z listy znajomych. Numer seryjny, zakup, właściciel, historia, cena i notatki pozostają prywatne. Nie udostępniaj danych innych osób w polach technicznych. Nagrania i osobne pliki nie są przesyłane, eksportuj je jako WAV. Zapis działa tylko w zakresie bieżącego konta; gość nigdy nie wyświetla danych konta. Dodatkowe wskazówki i przykład importu specyfikacji przez AI znajdziesz w kartotece.</p>
   <div class="row"><button id="tutorialOpen" type="button">▶ Film instruktażowy</button><span id="tutorialHelpStatus" role="status"></span></div>
@@ -623,7 +630,7 @@ if(globalThis.location?.origin==="https://guitar-auth-test.maxus00labs.pl"&&glob
    </ul><p>Jeśli odsłuch nie działa, najpierw włącz go przyciskiem, sprawdź głośność i upewnij się, że plik otwarto z obsługą JavaScript oraz Web Audio.</p></details>
    <details class="manual-topic"><summary>12. Mikrofon na iPadzie i iPhonie <span class="detail-expand"> · rozwiń opis</span><span class="detail-collapse"> · zwiń opis</span></summary><p>Podgląd pliku może nie udostępniać mikrofonu, choć odtwarza dźwięk. HTML nie może nadać sobie uprawnień aplikacji. Jeśli czytnik widnieje w Ustawienia → Prywatność i ochrona → Mikrofon, zezwól tylko tej aplikacji. Jeśli nie widnieje lub nadal nie działa, skorzystaj z Safari i adresu HTTPS lub localhost. Nie wyłączaj zabezpieczeń urządzenia.</p><p><strong>iPad bez publikowania:</strong> utwórz oddzielny folder w Plikach zawierający wyłącznie kopię HTML. Lokalny serwer może udostępnić ten folder pod adresem localhost, a Safari otworzyć go obok aplikacji serwera w widoku dwóch okien. Wybieraj adres localhost, nie adres IP sieci Wi-Fi; nie udostępniaj całego iCloud ani katalogu nagrań. Zatrzymaj serwer po ćwiczeniach. Test na fizycznym iPadzie jest potrzebny, aby potwierdzić dostęp.</p><p><strong>Awaryjnie:</strong> w Dyktafonie nagraj trzy powtórzenia tej samej frazy. Zakończ nagranie, wybierz Udostępnij → Zachowaj w Plikach. W looperze ustaw właściwe metrum, tempo i liczbę taktów, a następnie „Wczytaj nagranie” (nie „Wczytaj gotową pętlę”). Program spróbuje sam znaleźć jeden cykl. Nie usuwaj oryginału.</p></details>
   </div>
-  <div class="manual-change"><strong>Aktualizacja 31.0.6 TEST:</strong> Moje konto widoczne u góry, panele w przyciskach, Tuner na pierwszym miejscu, bez samoczynnego uruchamiania mikrofonu.  trwała lokalna kartoteka instrumentów, czytelny import, Kosz oraz instrukcja AI. Logowanie i synchronizacja w prywatnym środowisku wymagają odrębnej zaakceptowanej konfiguracji. Zachowuj kopie JSON i nagrania WAV osobno. Sekcja Prywatność i pamięć urządzenia objaśnia zapis i użycie mikrofonu. <strong>Aktualizacja v23:</strong> samouczek filmowy na pierwsze uruchomienie i w instrukcji. Bez automatycznego odtwarzania i bez zmian zapisów. <strong>Aktualizacja v22:</strong> tuner stabilizuje wskazanie i rozróżnia słaby sygnał, szum i zanik dźwięku. Ostatni pomiar pozostaje przez chwilę oznaczony jako nieaktualny; strojenie wykonuj tylko przy aktualnym pomiarze. Dostępne są trzy czułości i wybór struny. Mikrofon analizowany lokalnie, bez zapisu. Looper ma opcjonalną redukcję stałego szumu i dudnienia, z pomiarem tła podczas odliczania oraz wyborem oryginału lub wersji po redukcji w odsłuchu i eksporcie WAV. <strong>Aktualizacja v20:</strong> metronom kontroluje stan i postęp zegara audio, uruchamia klik po ponownym starcie i oferuje przycisk „Przywróć klik”. W v19: tuner używa wspólnego dostępu do mikrofonu z looperem, miernik wskazuje obecność sygnału niezależnie od rozpoznania struny, a uruchomienie analizy po zgodzie na mikrofon jest ponawiane. W v18: bezpośrednie przeciąganie znaczników P/K na przebiegu, pola czasu przyjazne klawiaturze i zwarty panel odliczania/nagrywania. W v17: niezależna regulacja głośności pętli do 1600% (z limitem szczytów), metronomu do 250% i opcjonalny zapis WAV z ustawioną głośnością. Nagrywanie, zapis i import v16 potwierdzone na rzeczywistym iPadzie w Safari przez a-Shell. W v16: test dostępu do mikrofonu bez zapisu, rozróżnienie blokady czytnika, uprawnień i braku obsługi nagrywania. Instrukcja lokalnego uruchomienia w Safari. W v15: dwa widoki (kompaktowy i pełny), szybki wybór sekcji, rozwijane objaśnienia i globalny pasek aktywnych ćwiczeń. Zachowano rozpoznawanie chwytów v14 i tuner v13. Zachowano zapis nazwanych pętli WAV i konfiguracji podkładów JSON z v12. Generowanie gotowego dźwięku podkładu pozostaje niedostępne. Instrukcja jest integralną częścią aplikacji i podlega aktualizacji przy rozbudowie programu.</div>
+  <div class="manual-change"><strong>Aktualizacja 31.0.7 TEST:</strong> Moje konto widoczne u góry, panele w przyciskach, Tuner na pierwszym miejscu, bez samoczynnego uruchamiania mikrofonu.  trwała lokalna kartoteka instrumentów, czytelny import, Kosz oraz instrukcja AI. Logowanie i synchronizacja w prywatnym środowisku wymagają odrębnej zaakceptowanej konfiguracji. Zachowuj kopie JSON i nagrania WAV osobno. Sekcja Prywatność i pamięć urządzenia objaśnia zapis i użycie mikrofonu. <strong>Aktualizacja v23:</strong> samouczek filmowy na pierwsze uruchomienie i w instrukcji. Bez automatycznego odtwarzania i bez zmian zapisów. <strong>Aktualizacja v22:</strong> tuner stabilizuje wskazanie i rozróżnia słaby sygnał, szum i zanik dźwięku. Ostatni pomiar pozostaje przez chwilę oznaczony jako nieaktualny; strojenie wykonuj tylko przy aktualnym pomiarze. Dostępne są trzy czułości i wybór struny. Mikrofon analizowany lokalnie, bez zapisu. Looper ma opcjonalną redukcję stałego szumu i dudnienia, z pomiarem tła podczas odliczania oraz wyborem oryginału lub wersji po redukcji w odsłuchu i eksporcie WAV. <strong>Aktualizacja v20:</strong> metronom kontroluje stan i postęp zegara audio, uruchamia klik po ponownym starcie i oferuje przycisk „Przywróć klik”. W v19: tuner używa wspólnego dostępu do mikrofonu z looperem, miernik wskazuje obecność sygnału niezależnie od rozpoznania struny, a uruchomienie analizy po zgodzie na mikrofon jest ponawiane. W v18: bezpośrednie przeciąganie znaczników P/K na przebiegu, pola czasu przyjazne klawiaturze i zwarty panel odliczania/nagrywania. W v17: niezależna regulacja głośności pętli do 1600% (z limitem szczytów), metronomu do 250% i opcjonalny zapis WAV z ustawioną głośnością. Nagrywanie, zapis i import v16 potwierdzone na rzeczywistym iPadzie w Safari przez a-Shell. W v16: test dostępu do mikrofonu bez zapisu, rozróżnienie blokady czytnika, uprawnień i braku obsługi nagrywania. Instrukcja lokalnego uruchomienia w Safari. W v15: dwa widoki (kompaktowy i pełny), szybki wybór sekcji, rozwijane objaśnienia i globalny pasek aktywnych ćwiczeń. Zachowano rozpoznawanie chwytów v14 i tuner v13. Zachowano zapis nazwanych pętli WAV i konfiguracji podkładów JSON z v12. Generowanie gotowego dźwięku podkładu pozostaje niedostępne. Instrukcja jest integralną częścią aplikacji i podlega aktualizacji przy rozbudowie programu.</div>
   <details data-instructions-sender="guitar" class="instructions-connector"><summary>Sprawdź w instrukcjach · TEST</summary>
 <p>Wpisz tylko publiczne dane techniczne. Nie wpisuj numeru seryjnego, adresu, faktury, przepisu, nagrania, położenia ani danych prywatnych. Zapytanie nie odczytuje żadnych danych z tej aplikacji.</p>
 <form><label>Marka<input name="manufacturer" maxlength="80" autocomplete="off"></label><label>Model<input name="model" maxlength="80" autocomplete="off"></label><label>Temat / pytanie techniczne<input name="topic" maxlength="180" autocomplete="off"></label><div class="instructions-actions"><button type="submit" data-primary>Przygotuj zapytanie</button><button type="button" data-reset>Wyczyść</button></div></form>
@@ -845,8 +852,8 @@ if(globalThis.location?.origin==="https://guitar-auth-test.maxus00labs.pl"&&glob
 </section>
 <section id="backing" class="below">
  <div class="tag">PLANOWANIE WŁASNEGO PODKŁADU</div>
- <h2>Konfigurator podkładu <span class="badge">tryb edukacyjny</span></h2><p class="subtext">Plan bez generowania muzyki; własne audio w looperze.</p>
- <details class="educational-detail"><summary>Jak skonfigurować podkład <span class="detail-expand"> · rozwiń opis</span><span class="detail-collapse"> · zwiń opis</span></summary><p>Wybierz klasyczny schemat harmonii, rytm, metrum i tempo. Możesz zobaczyć przebieg ćwiczenia i ustawić metronom lub looper nagrania na te parametry. Automatyczne generowanie muzycznego podkładu nie jest jeszcze dostępne w tym pliku.</p></details>
+ <h2>Konfigurator podkładu <span class="badge">tryb edukacyjny</span></h2><p class="subtext">Przygotuj własny podkład ćwiczeniowy i odsłuchaj go bezpośrednio w aplikacji (bezpłatnie, lokalnie).</p>
+ <details class="educational-detail"><summary>Jak skonfigurować podkład <span class="detail-expand"> · rozwiń opis</span><span class="detail-collapse"> · zwiń opis</span></summary><p>Wybierz klasyczny schemat harmonii, rytm, metrum i tempo. Odsłuch tworzy proste, syntetyczne akordy, bas i puls perkusyjny wyłącznie na podstawie wybranych ustawień. Nie odtwarza utworów ani melodii. Potem możesz osobno przekazać parametry do metronomu i loopera.</p></details>
  <div class="backing-settings">
   <label class="label" for="backStyle">Styl</label><select id="backStyle"><option value="jazz">Jazz</option><option value="blues">Blues-rock</option><option value="pop">Pop</option><option value="rock">Rock</option><option value="hardrock">Hard rock</option><option value="metal">Metal</option><option value="alternative">Alternatywa</option></select>
   <label class="label" for="backRoot">Tonika</label><select id="backRoot"></select>
@@ -858,7 +865,7 @@ if(globalThis.location?.origin==="https://guitar-auth-test.maxus00labs.pl"&&glob
  </div>
  <div id="backSummary" class="strip"></div>
  <div id="backChords" class="style-chords" aria-label="Wybrany schemat harmoniczny"></div>
- <div class="row"><button id="backPreview" type="button">Pokaż przebieg bez dźwięku</button><button id="backStop" type="button" disabled>Zatrzymaj</button><button id="backToLooper" type="button">Ustaw looper i metronom</button></div>
+ <div class="row backing-primary-actions"><button id="backPreview" type="button">Odtwórz podkład</button><button id="backStop" type="button" disabled>Zatrzymaj podkład</button></div><div class="row backing-secondary-actions"><button id="backVisual" type="button">Pokaż przebieg bez dźwięku</button><button id="backToLooper" type="button">Ustaw looper i metronom</button></div>
  <p id="backStatus" class="subtext" role="status">Podgląd nie jest uruchomiony.</p>
  <div class="saved-panel">
   <h3>Moje ustawienia podkładów</h3>
@@ -869,7 +876,7 @@ if(globalThis.location?.origin==="https://guitar-auth-test.maxus00labs.pl"&&glob
   <a href="#looper">Masz gotowy podkład audio? Otwórz i zapisz go w looperze.</a>
  </div>
  <details class="back-copy"><summary>Parametry do zapisania / skopiowania</summary><textarea id="backDescription" readonly rows="5" aria-label="Wybrane parametry podkładu"></textarea><button type="button" id="backCopy">Kopiuj opis</button></details>
- <details class="educational-detail"><summary>Podkład audio a konfiguracja <span class="detail-expand"> · rozwiń opis</span><span class="detail-collapse"> · zwiń opis</span></summary><p class="subtext">Możesz wczytać własny, gotowy podkład w Looperze i zapętlić rzeczywiste nagranie przy tym samym ustawieniu. W tym trybie nie powstają nowe dźwięki muzyczne. Do generowania gotowego podkładu potrzebna jest osobna funkcja Sound.</p></details>
+ <details class="educational-detail"><summary>Podkład audio a konfiguracja <span class="detail-expand"> · rozwiń opis</span><span class="detail-collapse"> · zwiń opis</span></summary><p class="subtext">Możesz wczytać własny, gotowy podkład w Looperze i zapętlić rzeczywiste nagranie przy tym samym ustawieniu. Lokalny odsłuch tworzy wyłącznie ćwiczeniowe dźwięki syntetyczne. Nie zapisuje gotowego nagrania WAV, nie używa mikrofonu, nie pobiera audio ani nie wykonuje połączeń z usługą zewnętrzną. Zapis pliku ustawień pozostaje plikiem danych (.json), nie dźwiękiem. Przekazanie parametrów do loopera jest osobnym działaniem i nie uruchamia nagrywania.</p></details>
 </section>
 <section id="looper" class="below">
  <div class="tag">NAGRYWANIE I POWTARZANIE WŁASNEJ GRY</div><h2>Looper inteligentny <span class="badge">beta</span></h2><p class="subtext">Nagraj lub wczytaj własną grę. Najlepiej trzy powtórzenia.</p>
@@ -948,6 +955,7 @@ if(globalThis.location?.origin==="https://guitar-auth-test.maxus00labs.pl"&&glob
  <div class="tutorial-actions"><button type="button" id="tutorialSkip">Pomiń / przejdź do aplikacji</button></div>
  <p class="subtext">Film możesz ponownie otworzyć w sekcji „? Instrukcja i udostępnianie”.</p>
 </dialog>
+<script src="./backing-audio.js?v=guitar-31.0.7-backing-TEST"></script>
 <script>if(globalThis.location?.origin!=="https://guitar-auth-test.maxus00labs.pl"||globalThis.location?.pathname!=="/")throw new Error("Nieprawidłowy adres programu. Otwórz wyłącznie zatwierdzony adres HTTPS TESTU.");
 
 (function appScope() {
@@ -1215,6 +1223,7 @@ function disableSound(message){
  audioStatus(message||'Odsłuch jest wyłączony.');
 }
 async function toggleSound(){
+ if(backingRunning)stopBacking();
  if(soundEnabled){rememberSoundPreference(false);disableSound();return}
  soundEnabled=true;updateSoundControls();audioStatus('Włączanie odsłuchu…');
  let request=++audioRequest;
@@ -1758,6 +1767,7 @@ function scheduleRhythm(d,stepSeconds,token){
  rhythmStatus('Metronom działa: '+rhythmTempo()+' BPM'+(metronomePercent===0?' · głośność 0%.':' · klik aktywny.'));
 }
 function startRhythm(){
+ if(backingRunning)stopBacking();
  if(loopRecordState!=='idle'){rhythmStatus('Nagrywanie loopera jest aktywne. Korzystaj z jego metronomu.');return}
  if(documentHidden())return;
  stopLoopGuide();stopRhythm();const token=++rhythmToken,d=rhythmDef(),stepMs=60000/rhythmTempo()/d.sub,click=$('rhythmClick').checked;
@@ -2456,9 +2466,8 @@ function bindLoopBoundaryControls(){
  }
 }
 
-/* A silent educational plan for user-selected standard harmony exercises.
-   It contains no musical audio generation, sequencing of tones or accompaniment. */
-let backingTimer=0,backingRunning=false,backingStartClock=0;
+/* Generic user-selected educational accompaniment, local Web Audio only. */
+let backingTimer=0,backingRunning=false,backingStartClock=0,backingToken=0,backingEngine=null,backingMode=null;
 function backingBpm(){return readBpm('backTempo')}
 function backingPattern(){const style=safeStyle($('backStyle').value);return STYLE_PATTERNS[style].find(p=>p.id===$('backPattern').value)||STYLE_PATTERNS[style][0]}
 function backingRoot(){return CHROMATIC_ROOTS.includes($('backRoot').value)?$('backRoot').value:'C'}
@@ -2483,23 +2492,46 @@ function renderBacking(){
  $('backChords').innerHTML=c.map((ch,i)=>'<div class="back-chord" data-back-bar="'+i+'"><small>Takt '+(i+1)+' · '+ch.roman+'</small><b>'+displayChord(ch)+'</b></div>').join('');
  $('backDescription').value='Styl: '+STYLE_NAMES[safeStyle($('backStyle').value)]+'\nTonika: '+display(root)+'\nKlasyczny schemat: '+p.name+'\nAkordy: '+c.map(displayChord).join(' | ')+'\nMetrum: '+r.meter+'\nRytm: '+r.name+'\nTempo: '+bpm+' BPM\nDocelowe brzmienie: '+$('backInstrument').value;
 }
-function stopBacking(){
- if(backingTimer)cancelAnimationFrame(backingTimer);backingTimer=0;backingRunning=false;
+function backingControls(){
+ $('backPreview').disabled=backingRunning;$('backVisual').disabled=backingRunning;$('backStop').disabled=!backingRunning;updateWorkspaceActivity();
+}
+function stopBacking(message='Podgląd zatrzymany.'){
+ backingToken++;if(backingTimer)cancelAnimationFrame(backingTimer);backingTimer=0;backingRunning=false;backingMode=null;
+ if(backingEngine){backingEngine.stop();backingEngine=null;}
  for(const el of $('backChords').querySelectorAll('[data-back-bar]'))el.classList.remove('back-current');
- $('backPreview').disabled=false;$('backStop').disabled=true;$('backStatus').textContent='Podgląd zatrzymany.';updateWorkspaceActivity()
+ backingControls();$('backStatus').textContent=message;
+}
+function renderBackingPosition(getPosition,caption,token){
+ let last=-1,beatLast=-1;
+ const tick=()=>{if(!backingRunning||token!==backingToken)return;const pos=getPosition();if(!pos)return;const bar=pos.bar,beat=pos.beat,barChanged=bar!==last;
+  if(barChanged){for(const el of $('backChords').querySelectorAll('[data-back-bar]'))el.classList.toggle('back-current',+el.dataset.backBar===bar);last=bar;}
+  if(beat!==beatLast||barChanged){$('backStatus').textContent='Takt '+(bar+1)+' / '+backingChords().length+' • puls '+beat+' / '+backingRhythm().beats+' • '+caption;beatLast=beat;}
+  backingTimer=requestAnimationFrame(tick);
+ };backingTimer=requestAnimationFrame(tick);
 }
 function playBackingVisual(){
  stopBacking();const r=backingRhythm(),barMs=r.beats*60000/backingBpm(),count=backingChords().length;
- backingRunning=true;updateWorkspaceActivity();backingStartClock=performance.now();$('backPreview').disabled=true;$('backStop').disabled=false;
- let last=-1,beatLast=-1;
- const tick=()=>{if(!backingRunning)return;
-  const elapsed=performance.now()-backingStartClock,bar=Math.floor(elapsed/barMs)%count,beat=Math.floor((elapsed%barMs)/(barMs/r.beats))+1;
-  const barChanged=bar!==last;
-  if(barChanged){for(const el of $('backChords').querySelectorAll('[data-back-bar]'))el.classList.toggle('back-current',+el.dataset.backBar===bar);last=bar}
-  if(beat!==beatLast||barChanged){$('backStatus').textContent='Takt '+(bar+1)+' / '+count+' • puls '+beat+' / '+r.beats+' • podgląd bez dźwięku';beatLast=beat}
-  backingTimer=requestAnimationFrame(tick)
- };
- backingTimer=requestAnimationFrame(tick)
+ backingRunning=true;backingMode='visual';backingControls();backingStartClock=performance.now();const token=backingToken;
+ renderBackingPosition(()=>{const elapsed=performance.now()-backingStartClock;return{bar:Math.floor(elapsed/barMs)%count,beat:Math.floor((elapsed%barMs)/(barMs/r.beats))+1};},'podgląd bez dźwięku',token);
+}
+function backingPlaybackAllowed(){return workspaceModule==='backing'&&!documentHidden()&&loopRecordState==='idle'&&!loopDevicePending&&!loopStream&&!loopSource&&!loopPlayPending&&tunerState==='idle'&&!rhythmRunning&&!loopGuidePreview&&!loopGuidePending&&activeVoices.length===0;}
+async function playBackingAudio(){
+ if(backingRunning)return;
+ if(!backingPlaybackAllowed()){$('backStatus').textContent='Zatrzymaj tuner, metronom, odtwarzanie lub nagrywanie przed odsłuchem.';return;}
+ const API=window.GuitarBackingEngine;if(!API){$('backStatus').textContent='Nie można przygotować odsłuchu. Sprawdź aktualizację aplikacji.';return;}
+ const r=backingRhythm(),chords=backingChords();let plan;
+ try{plan=API.plan({style:safeStyle($('backStyle').value),instrument:$('backInstrument').value,bpm:backingBpm(),beats:r.beats,sub:r.sub,strokes:r.strokes,accents:r.accents,chords:chords.map(c=>({root:mod(pc(c.root)),offsets:c.offsets}))});}catch(_){$('backStatus').textContent='Nie można przygotować wybranego schematu podkładu.';return;}
+ const token=++backingToken;backingRunning=true;backingMode='audio';backingControls();$('backStatus').textContent='Uruchamianie lokalnego odsłuchu…';let timeout;
+ try{
+  // The actual Start click is the only gesture that initializes/resumes audio.
+  const resumed=initAudio(true);await Promise.race([resumed,new Promise((_,reject)=>{timeout=setTimeout(()=>reject(Error('Audio zablokowane')),1800)})]);
+  if(token!==backingToken||!backingRunning)return;
+  if(!backingPlaybackAllowed()||audioContext?.state!=='running')throw Error('Audio zablokowane');
+  backingEngine=API.create(audioContext,masterGain,plan,{isAllowed:()=>token===backingToken&&backingRunning&&backingPlaybackAllowed(),onError:message=>{if(token===backingToken)stopBacking(message);}});
+  if(!backingEngine.start()){if(token===backingToken)stopBacking('Nie udało się uruchomić odsłuchu.');return;}
+  renderBackingPosition(()=>backingEngine?.position(),'odsłuch syntetycznego podkładu',token);
+ }catch(_){if(token===backingToken)stopBacking('Nie udało się uruchomić dźwięku. Spróbuj ponownie lub wybierz podgląd bez dźwięku.');}
+ finally{if(timeout)clearTimeout(timeout);}
 }
 function applyBackingToLooper(){
  if(loopRecordState!=='idle')return;
@@ -2515,7 +2547,8 @@ function initBacking(){
  for(const id of ['backStyle','backRoot','backPattern','backMeter','backRhythm','backTempo','backInstrument'])$(id).onchange=()=>{
   stopBacking();populateBacking();$('backTempo').value=backingBpm();renderBacking()
  };
- $('backPreview').onclick=playBackingVisual;$('backStop').onclick=stopBacking;$('backToLooper').onclick=applyBackingToLooper;
+ $('backPreview').onclick=playBackingAudio;$('backVisual').onclick=playBackingVisual;$('backStop').onclick=()=>stopBacking();$('backToLooper').onclick=applyBackingToLooper;
+ $('backTempo').oninput=()=>{if(backingRunning)stopBacking('Zmieniono tempo — uruchom odsłuch ponownie.');};
  $('backCopy').onclick=async()=>{try{if(navigator.clipboard&&navigator.clipboard.writeText){await navigator.clipboard.writeText($('backDescription').value);$('backStatus').textContent='Skopiowano parametry.'}else throw new Error('clipboard')}catch(_){$('backDescription').focus();$('backDescription').select();$('backStatus').textContent='Zaznaczono opis. Użyj polecenia Kopiuj.'}};
 }
 
@@ -2816,6 +2849,7 @@ function stopTuner(message='Tuner wyłączony. Mikrofon zwolniony.') {
  resetTunerReading('Tuner wyłączony.');updateTunerButtons();tunerStatus(message);
 }
 async function startTuner() {
+ if(backingRunning)stopBacking();
  if(tunerState!=='idle'||documentHidden())return;
  if(loopRecordState!=='idle'||loopDevicePending){tunerStatus('Zakończ nagranie lub analizę loopera przed rozpoczęciem strojenia.');return;}
  if(microphoneAvailability()!=='available'){tunerStatus(microphoneHint());return;}
@@ -2902,9 +2936,9 @@ function workspaceScroll(id){
  const target=$(id);if(target&&typeof target.scrollIntoView==='function'){const bar=$('workspaceBar');if(workspaceKnown(id)&&typeof bar.getBoundingClientRect==='function'&&target.style)target.style.scrollMarginTop=(Math.ceil(bar.getBoundingClientRect().height)+18)+'px';target.scrollIntoView({behavior:'auto',block:'start'});}
 }
 function navigateWorkspace(id,scroll=true){
- if(id==='manual'){$('manual').open=true;if(scroll)workspaceScroll('manual');return true;}
+ if(id==='manual'){if(backingRunning)stopBacking();$('manual').open=true;if(scroll)workspaceScroll('manual');return true;}
  if(!workspaceKnown(id))return false;
- workspaceModule=id;workspaceVisibility();
+ if(id!=='backing'&&backingRunning)stopBacking();workspaceModule=id;workspaceVisibility();
  if(scroll)workspaceScroll(id);
  return true;
 }
@@ -2923,7 +2957,7 @@ function workspaceActivityEntries(){
  if(loopRecordState==='analyzing')entries.push({id:'looper',label:'Looper: analiza',passive:true});
  if(rhythmRunning)entries.push({id:'rhythms',label:'Metronom'});
  if((loopGuidePreview||loopGuidePending)&&!['request','countdown','recording'].includes(loopRecordState))entries.push({id:'looper',label:'Próba metronomu'});
- if(backingRunning)entries.push({id:'backing',label:'Podgląd podkładu'});
+ if(backingRunning)entries.push({id:'backing',label:backingMode==='audio'?'Odsłuch podkładu':'Podgląd podkładu'});
  return entries;
 }
 function updateWorkspaceActivity(){
@@ -3603,7 +3637,7 @@ function bindAudioControls() {
   $('soundToggle').onclick = toggleSound;
   $('soundReplay').onclick = playSelectedChord;
   $('soundTimbre').onchange = () => {
-    audioRequest++;
+    if(backingRunning)stopBacking();audioRequest++;
     stopVoices();
     if (soundEnabled) {
       const label = $('soundTimbre').value === 'guitar' ? 'gitara akustyczna' : 'czysty ton';
@@ -3611,7 +3645,7 @@ function bindAudioControls() {
     }
   };
   $('soundVolume').oninput = () => {
-    if (masterGain && audioContext) {
+    if(backingRunning)stopBacking();if (masterGain && audioContext) {
       masterGain.gain.setTargetAtTime(Number($('soundVolume').value) / 100, audioContext.currentTime, 0.02);
     }
   };
