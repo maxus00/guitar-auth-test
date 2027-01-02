@@ -1,4 +1,4 @@
-# 31.0.7 TEST — wyłącznie fikcyjne dane
+# 31.0.8 TEST — wyłącznie fikcyjne dane
 
 # Moja Gitara — instrukcja specyfikacji dla człowieka i AI
 
@@ -28,12 +28,12 @@ Moja Gitara jest narzędziem muzycznym i prywatną kartoteką instrumentów. Do 
 
 Wersja schematu `guitar-ai-spec-v1`; plik maksymalnie 256 KiB. Aplikacja nie łączy się automatycznie z asystentem AI. Samodzielnie wybierasz, gdzie wkleisz polecenie i jakie publiczne dane podasz asystentowi. Asystent może odczytać publiczne pliki instrukcji i schematu wskazane w poleceniu, ale nie otrzymuje automatycznego dostępu do Twojego konta, kartoteki ani kontaktów.
 
-## 31.0.7 TEST
+## 31.0.8 TEST
 Style: jazz, blues-rock, pop, rock, hard rock, metal i alternatywa. Schematy to ogólne ćwiczenia harmoniczne bez melodii utworów. Wybierz styl w panelu Style muzyczne lub Konfigurator podkładu, następnie tonikę i schemat. Konfigurator pozwala na lokalny, syntetyczny odsłuch ćwiczeniowego podkładu lub podgląd bez dźwięku. Nie odtwarza utworów. Tryb Pro włącza dodatkowe regulacje nagrywania i precyzyjnej korekty; wszystkie moduły pozostają dostępne. Włączone ustawienie zaawansowane pozostaje widoczne również po wyłączeniu Pro. Nie importuj prywatnych danych do TEST.
 
 Tabulatura TEST: wklej lub wczytaj własny, legalnie posiadany tekst sześciu linii. Podgląd wybranego zakresu kolumn działa lokalnie i bez odtwarzania dźwięku; aplikacja nie pobiera utworów, nie przepisuje nut ani nie ustala automatycznie postępu gry. Oryginał pozostaje bez zmian.
 
-## Instrukcja użytkowa dla asystenta AI – zakres 31.0.7 TEST
+## Instrukcja użytkowa dla asystenta AI – zakres 31.0.8 TEST
 
 Jesteś przewodnikiem funkcji aplikacji, nie twórcą repertuaru. Najpierw zapytaj, co użytkownik chce zrobić, jaki widzi moduł i czy jest to tryb TEST. Używaj dokładnych nazw przycisków. Nie obiecuj funkcji niewidocznych w tej wersji, nie zalecaj odinstalowania aplikacji ani usuwania danych przeglądarki. Dane i nagrania użytkownika nie są automatycznie dostępne dla AI.
 
@@ -50,12 +50,12 @@ Jesteś przewodnikiem funkcji aplikacji, nie twórcą repertuaru. Najpierw zapyt
 ### Tuner
 Po zwykłym otwarciu domyślnie widoczny jest Tuner. W menu paneli stoi na pierwszym miejscu. Kliknij „Uruchom tuner”, aby świadomie włączyć mikrofon. Przejście do innego panelu kończy strojenie; jawne odnośniki do modułów nadal działają.
 
-## Układ 31.0.7 TEST
+## Układ 31.0.8 TEST
 Przycisk „Moje konto” jest w nagłówku i rozwija kartę poniżej. W zalogowanej karcie pod jej tytułem są najpierw aktualne dane konta, potem status synchronizacji. Panele są widoczne w nawigacji, Tuner jest pierwszy. Przyciski ustawień i potwierdzania synchronizacji zachowują dotychczasowe zasady.
 
 Główne panele nawigacji mają wspólną wysokość minimum 56 px (równe wiersze z możliwością powiększenia przy dużym tekście), odstępy 8 px standardowo i 6 px kompaktowo. Pomoc „? Instrukcja” znajduje się w nagłówku; nie ma osobnego kafla w siatce.
 
-Wersja 31.0.7 TEST: główna obudowa zajmuje pełną szerokość dostępną w oknie. Na ekranach od 821 px boczne odstępy 24 px (lub więcej, jeżeli wymaga tego bezpieczny obszar ekranu); na małych ekranach pozostają poprzednie ustawienia. Wysokość paneli 56 px bez zmian.
+Wersja 31.0.8 TEST: główna obudowa zajmuje pełną szerokość dostępną w oknie. Na ekranach od 821 px boczne odstępy 24 px (lub więcej, jeżeli wymaga tego bezpieczny obszar ekranu); na małych ekranach pozostają poprzednie ustawienia. Wysokość paneli 56 px bez zmian.
 Przełącznik „Pro: wł.” / „Pro: wył.” znajduje się w nagłówku, a opis rzeczywistego trybu na pasku bezpośrednio pod nagłówkiem. To dotychczasowy przełącznik z niezmienioną funkcją.
 Ostrzeżenie TEST jest w ramce na samej górze; szczegółowe zasady prywatności i synchronizacji pozostają pod kontem, bez powtórzenia tej ramki.
 Ponowne sprawdzenie synchronizacji wykonuje się w Ustawienia konta → Sprawdź synchronizację; nie ma osobnego przycisku dla tego zwykłego działania. Kontekstowe rozwiązywanie rzeczywistego konfliktu nadal jest dostępne.
@@ -68,13 +68,17 @@ Karta Moje konto ma kolejność: tytuł, nazwa zalogowanego użytkownika (lub rz
 
 Jeden wybrany panel jest widoczny naraz. Dawna preferencja „pełny” nie uruchamia już wszystkich paneli; jej wartość zachowano jedynie dla kompatybilności danych.
 
-Wersja 31.0.7 TEST: pełnoszeroki nagłówek z ikoną aplikacji, tytułem, hasłem i wersją, wspólne przyciski po prawej. Sprawdź aktualizację znajduje się na końcu prawej grupy nagłówka; komunikat pojawia się tylko po sprawdzeniu lub gdy wymaga uwagi. Pasek trybu standardowego/Pro bezpośrednio pod nagłówkiem odzwierciedla rzeczywisty stan. Jeśli nowa wersja oczekuje, zapisz nagrania i zmiany, zamknij wszystkie karty/okna Moja Gitara, a następnie otwórz ją ponownie. Nie kasuj danych ani pamięci witryny. Gdy nowy kontroler aktywuje się w otwartym oknie, odświeżenie wymaga potwierdzenia i sprawdzenia lokalnego stanu pracy. Zwykła zmiana panelu nie przewija strony; jawne odnośniki nadal prowadzą do celu.
+Wersja 31.0.8 TEST: pełnoszeroki nagłówek z ikoną aplikacji, tytułem, hasłem i wersją, wspólne przyciski po prawej. Sprawdź aktualizację znajduje się na końcu prawej grupy nagłówka; komunikat pojawia się tylko po sprawdzeniu lub gdy wymaga uwagi. Pasek trybu standardowego/Pro bezpośrednio pod nagłówkiem odzwierciedla rzeczywisty stan. Jeśli nowa wersja oczekuje, zapisz nagrania i zmiany, zamknij wszystkie karty/okna Moja Gitara, a następnie otwórz ją ponownie. Nie kasuj danych ani pamięci witryny. Gdy nowy kontroler aktywuje się w otwartym oknie, odświeżenie wymaga potwierdzenia i sprawdzenia lokalnego stanu pracy. Zwykła zmiana panelu nie przewija strony; jawne odnośniki nadal prowadzą do celu.
 Tuner: nad listą strun są zawsze widoczne „Uruchom tuner” (zielony, główna akcja) oraz „Zatrzymaj tuner” (drugorzędna, dostępna gdy tuner działa). Pod listą strun znajduje się „Automatyczny wybór struny”, domyślnie aktywny; ręczny wybór pozostaje w trakcie strojenia, aż użytkownik ponownie wybierze tryb automatyczny. Mikrofon wymaga świadomego uruchomienia.
 
-Wersja 31.0.7 TEST zachowuje ujednolicony rozmiar tytułu (30 px / 24 px na małym ekranie), dekoracyjną żółtą kropkę oraz żółte hasło GITARA / TEORIA W PRAKTYCE pod tytułem. Pozostałe mechanizmy bez zmian.
+Wersja 31.0.8 TEST zachowuje ujednolicony rozmiar tytułu (30 px / 24 px na małym ekranie), dekoracyjną żółtą kropkę oraz żółte hasło GITARA / TEORIA W PRAKTYCE pod tytułem. Pozostałe mechanizmy bez zmian.
 Odstępy kontrolek: 8 px standard, 6 px kompakt; w kartotece instrumentów sekcja AI ma osobno pole polecenia, przycisk kopiowania i wybór pliku JSON, z wyraźnym odstępem. Zasady stosują się również do grup edycji/importu, kontroli audio, tunera, metronomu, podkładów, loopera, instrukcji i konta; celowo nie zmieniają geometrii gryfu, diagramów ani uchwytów przebiegu.
 
 Dla użytkownika: JSON to uporządkowany plik danych (.json), nie program ani nagranie dźwiękowe. AI może przygotować taki plik z publiczną specyfikacją instrumentu; aplikacja sprawdza jego format i pokazuje podgląd przed Twoim zatwierdzeniem. Nie przesyła informacji automatycznie do AI, nie dodawaj danych prywatnych. Ustawienia podkładu także można zachować w pliku .json (bez audio).
 Metronom: bezpośrednio pod wyborem rytmu i tempa znajdują się główne przyciski „Uruchom metronom” (zielony) i „Zatrzymaj metronom” oraz bieżący status. Przywracanie kliku i pozostałe regulacje pozostają niżej. Metronom nie uruchamia się sam.
 
-31.0.7 TEST — Konfigurator ma nowy lokalny generator ćwiczeniowy: wybierz styl, tonikę, ogólny schemat harmoniczny, rytm/metrum i BPM. Odtwórz podkład dopiero po kliknięciu; syntetyczne akordy, bas i puls perkusyjny zsynchronizowane z wybranymi parametrami. Zatrzymaj podkład kończy dźwięk. Zmiana panelu, parametrów lub konta, przejście aplikacji w tło lub utrata synchronizacji czasu zatrzymują odsłuch. Nie pobiera nagrań, nie odtwarza utworów, nie używa mikrofonu, nie zapisuje WAV ani nie wysyła danych do generatorów. Program nie miesza odsłuchu z innymi ćwiczeniami audio. Osobne Ustaw looper i metronom przenosi tylko parametry, bez automatycznego startu. Opisane brzmienie jest syntetyczne, nie gwarantuje imitacji rzeczywistego instrumentu.
+Od 31.0.7 TEST — Konfigurator ma lokalny generator ćwiczeniowy: wybierz styl, tonikę, ogólny schemat harmoniczny, rytm/metrum i BPM. Odtwórz podkład dopiero po kliknięciu; syntetyczne akordy, bas i puls perkusyjny zsynchronizowane z wybranymi parametrami. Zatrzymaj podkład kończy dźwięk. Zmiana panelu, parametrów lub konta, przejście aplikacji w tło lub utrata synchronizacji czasu zatrzymują odsłuch. Nie pobiera nagrań, nie odtwarza utworów, nie używa mikrofonu, nie zapisuje WAV ani nie wysyła danych do generatorów. Program nie miesza odsłuchu z innymi ćwiczeniami audio. Osobne Ustaw looper i metronom przenosi tylko parametry, bez automatycznego startu. Opisane brzmienie jest syntetyczne, nie gwarantuje imitacji rzeczywistego instrumentu.
+
+31.0.8 TEST — Tabulatura → Moje odnośniki do tabulatur: podaj pełny publiczny HTTPS oryginału, opcjonalną nazwę, a następnie „Zapisz odnośnik lokalnie”. „Otwórz oryginał” otwiera wskazaną, jawnie opisaną domenę w nowej karcie; nie ma pobierania, podglądu, kopiowania, odtwarzania ani rekonstrukcji treści serwisu przez aplikację. Usuń odnośnik usuwa wyłącznie lokalny wpis; lista jest odrębna dla gościa i kont na urządzeniu, bez synchronizacji lub kopii kartoteki. Nie zapisuj linków prywatnych ani zawierających tokeny. Własny materiał TXT nadal działa według dotychczasowych zasad.
+
+31.0.8 TEST — Odsłuch podkładu: dłuższe wybrzmiewanie wszystkich wybranych dźwięków akordu, bez zmiany basu i pulsu perkusyjnego, delikatny atak zależny od stylu i różne syntetyczne barwy akustyczna/klasyczna/clean/fortepian. Odsłuch nadal jest wyłącznie lokalnym ćwiczeniem syntetycznym, nie nagraniem znanego utworu.
