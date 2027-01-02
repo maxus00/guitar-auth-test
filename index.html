@@ -2,8 +2,8 @@
 <html lang="pl" class="origin-blocked">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>31.0.4 TEST • Moja Gitara</title>
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-TKbMKjxAlshmvLG5VlFWWhglukrjZ689b6k/47ZhY1Y=' 'sha256-uG9MkNp2nFzEEpIPG0CFBiEPU66+hLkpIM358sk0yvc=' 'sha256-41EyiVE/LzHiCLDGp1mY7cF3TBfLq3k1cN7mRpfAzP8='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob: data:; worker-src 'self' blob:; manifest-src 'self'; connect-src https://qibhfcnxuyvyhnjkbqxv.supabase.co; base-uri 'none'; form-action 'none'">
+<title>31.0.5 TEST • Moja Gitara</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-TKbMKjxAlshmvLG5VlFWWhglukrjZ689b6k/47ZhY1Y=' 'sha256-DQtyF6pXiNJO2KRPGKSRJHQDTcReH1U3g52xXgHVPXA=' 'sha256-/FBM34H8ZRz2E14KVtm26QQjepovsBRuDUnI69Lw2PI='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob: data:; worker-src 'self' blob:; manifest-src 'self'; connect-src https://qibhfcnxuyvyhnjkbqxv.supabase.co; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#0b1220">
@@ -471,6 +471,37 @@ header>#proStatus{display:block;max-width:100%;overflow-wrap:anywhere;margin-bot
 .workspace-controls,.workspace-mode,.workspace-running{gap:8px}
 .workspace-controls button{min-height:44px}
 @media(max-width:759px){.workspace-panels,body[data-workspace=compact] #workspaceNav{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.workspace-controls,.workspace-mode,.workspace-running{gap:6px}.workspace-panels>a{font-size:.9rem;padding:8px}}
+
+/* Shared full-bleed header anatomy, source-only Guitar update. */
+main{padding-top:14px}
+header.guitar-topbar,body[data-workspace=compact] header.guitar-topbar{width:100%;max-width:none;box-sizing:border-box;margin:0;padding:16px max(24px,env(safe-area-inset-right)) 12px max(24px,env(safe-area-inset-left));background:var(--card);border-bottom:1px solid var(--line);min-width:0}
+header.guitar-topbar .guitar-header-title{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;min-width:0}
+header.guitar-topbar .guitar-brand{display:flex;align-items:center;gap:8px;min-width:0;max-width:100%;flex:1 1 300px}
+header.guitar-topbar .guitar-app-icon{width:48px;height:48px;display:block;object-fit:contain;flex:0 0 48px;border-radius:12px}
+header.guitar-topbar .guitar-header-copy{flex:1 1 auto;min-width:0;max-width:100%}
+header.guitar-topbar h1{font-size:30px;line-height:1.2;font-weight:750;margin:0;letter-spacing:-.02em;overflow-wrap:anywhere;max-width:100%}
+header.guitar-topbar .guitar-header-copy>.subtext{font-size:14px;line-height:1.4;margin:2px 0;color:var(--muted)}
+header.guitar-topbar .guitar-header-version{font-size:12px;line-height:1.4;margin:0;color:var(--muted)}
+header.guitar-topbar .guitar-header-actions{display:flex;align-items:center;flex-wrap:wrap;gap:8px;min-width:0;max-width:100%}
+header.guitar-topbar .guitar-header-actions>*{min-height:44px;max-width:100%}
+.guitar-pro-status{width:100%;margin:0 0 8px;padding:8px;border:1px solid var(--line);border-radius:12px;font-size:14px;line-height:1.4;color:var(--muted);background:var(--card);box-sizing:border-box}
+@media(max-width:480px){.guitar-pro-status{padding:6px;margin-bottom:6px}}
+.guitar-app-update{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:0 0 12px;padding:8px;border:1px solid var(--line);border-radius:12px;background:var(--card);min-width:0;max-width:100%}
+.guitar-app-update p{margin:0;min-width:0;overflow-wrap:anywhere;font-size:14px}
+.guitar-update-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap;min-width:0;max-width:100%}
+.guitar-update-actions button{min-height:44px;max-width:100%;border:1px solid var(--muted);border-radius:12px;font-size:14px}
+@media(max-width:820px){header.guitar-topbar,body[data-workspace=compact] header.guitar-topbar{padding:12px max(16px,env(safe-area-inset-right)) 10px max(16px,env(safe-area-inset-left))}}
+@media(max-width:480px){header.guitar-topbar .guitar-header-title,header.guitar-topbar .guitar-brand,header.guitar-topbar .guitar-header-actions,.guitar-app-update,.guitar-update-actions{gap:6px}header.guitar-topbar h1{font-size:24px}header.guitar-topbar .guitar-app-icon{width:40px;height:40px;flex-basis:40px;border-radius:10px}.guitar-app-update{padding:6px}}
+
+/* Primary tuner action occupies the first position above the string list. */
+#tuner .tuner-targets>.tuner-actions{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:8px;margin:0 0 8px;min-width:0}
+#tuner .tuner-actions>button{min-height:56px;max-width:100%;min-width:0;padding:10px 12px;border-radius:12px;white-space:normal;overflow-wrap:anywhere;line-height:1.25;font-size:16px}
+#tuner #tunerStart:not(:disabled){background:#39d8a4;color:#082b20;border:1px solid #39d8a4;font-weight:800;box-shadow:inset 0 0 0 1px #8df0ca}
+#tuner #tunerStop{border:1px solid var(--muted);background:#1a2a41;font-weight:650;color:var(--text)}
+#tuner #tunerStop:disabled,#tuner #tunerStart:disabled{opacity:.55;cursor:not-allowed;box-shadow:none}
+#tuner #tunerAuto{margin-top:0;min-height:44px;width:100%}
+#tuner .tuner-strings{gap:8px;margin:8px 0}
+@media (max-width:480px){#tuner .tuner-targets>.tuner-actions,#tuner .tuner-strings{gap:6px}#tuner .tuner-targets>.tuner-actions{margin-bottom:6px}#tuner .tuner-actions>button{padding:9px 8px}}
 </style>
 <meta name="robots" content="noindex,nofollow"><style>html.origin-blocked body > :not(#origin-warning){display:none!important}html:not(.origin-blocked) #origin-warning{display:none!important}#origin-warning,#origin-move{max-width:65rem;margin:.75rem auto;padding:.75rem;font:inherit;box-sizing:border-box;overflow-wrap:anywhere}#origin-warning a,#origin-move a{color:inherit;text-decoration:underline}#origin-move summary{cursor:pointer}#origin-move{max-width:none;width:auto;margin:.75rem max(24px,env(safe-area-inset-right)) .75rem max(24px,env(safe-area-inset-left));border-radius:12px;background:var(--card);color:var(--text);min-width:0}#origin-move p{margin:6px 0 0}@media(max-width:820px){#origin-move{margin-left:max(10px,env(safe-area-inset-left));margin-right:max(10px,env(safe-area-inset-right))}}</style><style>
 .loop-primary-playback{margin:12px 0;padding:12px;border:2px solid var(--gold);border-radius:16px;background:#18283d}
@@ -489,15 +520,21 @@ body:not([data-pro="true"]) [data-pro-advanced]:not([data-pro-active]){display:n
 </head>
 <body><section id="origin-warning" role="alert"><h1>Moja Gitara</h1><p>To nie jest bezpieczny adres programu. Nic nie odczytano ani nie zapisano w pamięci aplikacji. Otwórz właściwy adres:</p><p><a href="https://guitar-auth-test.maxus00labs.pl/" rel="noreferrer">https://guitar-auth-test.maxus00labs.pl/</a></p><p>To odseparowany test; nie importuj danych prywatnych.</p></section><script>
 if(globalThis.location?.origin==="https://guitar-auth-test.maxus00labs.pl"&&globalThis.location?.pathname==="/"){document.documentElement.classList.remove("origin-blocked");const link=document.querySelector('[data-isolated-manifest]');if(link)link.setAttribute('href','./manifest.webmanifest');}
-</script><section id="origin-move" role="note" style="border:2px solid var(--gold);padding:12px"><strong>31.0.4 TEST — tylko fikcyjne dane</strong><p>Odseparowany TEST o własnej pamięci. Nie importuj prywatnej kartoteki ani nagrań osobistych. Wersja produkcyjna i jej dane pozostają bez zmian. PRYWATNY TEST HTTPS. Układ konta i paneli ujednolicony z pozostałymi aplikacjami. Przełącznik Pro do sprawdzenia.</p></section><main>
+</script><section id="origin-move" role="note" style="border:2px solid var(--gold);padding:12px"><strong>31.0.5 TEST — tylko fikcyjne dane</strong><p>Odseparowany TEST o własnej pamięci. Nie importuj prywatnej kartoteki ani nagrań osobistych. Wersja produkcyjna i jej dane pozostają bez zmian. PRYWATNY TEST HTTPS. Układ konta i paneli ujednolicony z pozostałymi aplikacjami. Przełącznik Pro do sprawdzenia.</p></section><header class="guitar-topbar"><div class="guitar-header-title"><div class="guitar-brand"><img class="guitar-app-icon" src="./icon-192.png" width="48" height="48" alt=""><div class="guitar-header-copy"><h1>Moja Gitara</h1><p class="subtext">Laboratorium gitarzysty · Koło kwintowe</p><p class="guitar-header-version">Wersja 31.0.5 TEST</p></div></div><div class="guitar-header-actions"><button id="proToggle" type="button" aria-pressed="false" aria-describedby="proStatus">Pro: wył.</button><a id="guitarHeaderHelp" href="#manual">? Instrukcja</a><button type="button" id="guitarAccountToggle" aria-controls="guitarAccountMenu" aria-expanded="false">Moje konto</button><button id="guitarAppUpdateCheck" type="button" disabled>Sprawdź aktualizację</button></div></div><p class="header-intro">Wybierz tonację, zobacz jej rodzinę akordów i znajdź odpowiednie dźwięki na gryfie. Zrozum zasady zamiast uczyć się tabel na pamięć.</p></header>
+<main>
+<p id="proStatus" class="guitar-pro-status" role="status" aria-live="polite">TRYB STANDARDOWY — podstawowe opcje</p>
+<section id="guitarAppUpdate" class="guitar-app-update" aria-label="Aktualizacja programu" hidden>
+<p id="guitarAppUpdateStatus" role="status" aria-live="polite"></p>
+<div class="guitar-update-actions"><button id="guitarAppUpdateReload" type="button" hidden>Odśwież po zapisaniu</button></div>
+</section>
 
 
-<header><div class="tag">GITARA / TEORIA W PRAKTYCE</div><div class="guitar-header-title"><div class="guitar-header-copy"><h1>Moja Gitara<span style="color:var(--gold)">.</span></h1><p class="subtext">Laboratorium gitarzysty · Koło kwintowe</p><p class="guitar-header-version">Wersja 31.0.4 TEST</p></div><div class="guitar-header-actions"><button id="proToggle" type="button" aria-pressed="false" aria-describedby="proStatus">Pro: wył.</button><a id="guitarHeaderHelp" href="#manual">? Instrukcja</a><button type="button" id="guitarAccountToggle" aria-controls="guitarAccountMenu" aria-expanded="false">Moje konto</button></div></div><span id="proStatus" aria-live="polite" class="subtext">Wszystkie moduły dostępne; dodatkowe regulacje ukryte.</span><p class="header-intro">Wybierz tonację, zobacz jej rodzinę akordów i znajdź odpowiednie dźwięki na gryfie. Zrozum zasady zamiast uczyć się tabel na pamięć.</p></header><section class="manual-panel guitar-account-card" id="guitarAccountMenu" aria-label="Moje konto" hidden>
+<section class="manual-panel guitar-account-card" id="guitarAccountMenu" aria-label="Moje konto" hidden>
 <div id="guitarSharedAccountRoot" role="region" aria-label="Wspólne konto"><h2>Moje konto</h2><p role="status" aria-live="polite">Gość · dane na tym urządzeniu</p><p class="subtext">Przygotowywanie logowania…</p></div>
 <div id="guitarSyncOverview"><p id="guitarSyncOverviewText" hidden>Gość · dane na tym urządzeniu</p><p id="guitarAccountStorageWarning" role="status" hidden></p><button id="guitarSyncOverviewAction" type="button" hidden>Rozwiąż konflikty synchronizacji</button></div>
 <details class="guitar-account-test-note"><summary>Zakres synchronizacji i prywatność</summary><p>Dostęp tylko dla zatwierdzonych testerów; logowanie dostępne tylko za zgodą i dla zatwierdzonych testerów. Nie używaj prawdziwej kartoteki. Synchronizacja obejmuje wyłącznie podstawowe dane techniczne i ustawienia, nie notatki, numery seryjne, zakup, właściciela, pliki ani nagrania.</p></details></section>
 <details class="manual-panel" id="manual">
- <summary><span class="manual-icon" aria-hidden="true">?</span> Instrukcja i udostępnianie <span class="manual-version">v31.0.4 · PRYWATNY TEST HTTPS</span></summary>
+ <summary><span class="manual-icon" aria-hidden="true">?</span> Instrukcja i udostępnianie <span class="manual-version">v31.0.5 · PRYWATNY TEST HTTPS</span></summary>
  <div class="manual-body">
   <h2>Jak korzystać z aplikacji</h2><p>Ćwicz bez logowania lub użyj prywatnej kartoteki. W trybie gościa instrumenty zapisują się na tym urządzeniu; przeglądarka może usunąć pamięć witryny, dlatego dodatkowa kopia JSON jest dostępna w „Zaawansowane”. Po zweryfikowanym logowaniu kartoteka oraz ustawienia ćwiczeń synchronizują się automatycznie. Przed przeniesieniem danych gościa wybierz je świadomie. Na karcie instrumentu „Udostępnij specyfikację” pozwala wybrać odbiorcę, podając e-mail lub kontakt z listy znajomych. Numer seryjny, zakup, właściciel, historia, cena i notatki pozostają prywatne. Nie udostępniaj danych innych osób w polach technicznych. Nagrania i osobne pliki nie są przesyłane, eksportuj je jako WAV. Zapis działa tylko w zakresie bieżącego konta; gość nigdy nie wyświetla danych konta. Dodatkowe wskazówki i przykład importu specyfikacji przez AI znajdziesz w kartotece.</p>
   <div class="row"><button id="tutorialOpen" type="button">▶ Film instruktażowy</button><span id="tutorialHelpStatus" role="status"></span></div>
@@ -509,7 +546,7 @@ if(globalThis.location?.origin==="https://guitar-auth-test.maxus00labs.pl"&&glob
 <p>Gdy uruchomisz tuner lub nagrywanie, aplikacja poprosi o mikrofon. Próbki dźwięku są analizowane przez przeglądarkę, bez wysyłania nagrania na serwer przez aplikację. Pętla jest tymczasowa; zachowaj WAV w Plikach przed zamknięciem. Akordy, metronom i podkład powstają lokalnie z syntezy dźwięku. Film z lektorem pobierany jest z hostingu dopiero na żądanie.</p>
 <p>Nie dodaliśmy reklam, skryptów śledzących ani własnych cookies. Hosting GitHub Pages odbiera zwykłe żądania sieciowe i rejestruje adres IP ze względów bezpieczeństwa. Google, Supabase oraz zewnętrzne katalogi otwarte z linków podlegają własnym zasadom prywatności. Nie czyść danych Safari i nie usuwaj aplikacji przed pobraniem oraz sprawdzeniem kopii JSON i ważnych nagrań.</p></details>
 <details class="manual-topic"><summary>Instalacja na ekranie i tryb offline <span class="detail-expand"> · rozwiń opis</span><span class="detail-collapse"> · zwiń opis</span></summary><p>Otwórz aplikację pod jej adresem HTTPS. Na iPadzie/iPhonie w Safari wybierz Udostępnij → Do ekranu głównego i Otwórz jako aplikację www, jeśli ta opcja jest widoczna. Na Androidzie użyj menu przeglądarki „Zainstaluj aplikację” lub „Dodaj do ekranu głównego”. Możesz też ćwiczyć bez instalacji w przeglądarce. Nie potrzebujesz lokalnego serwera. Mikrofon wymaga osobnego zezwolenia w otwartej aplikacji. Po pierwszym otwarciu online poczekaj na gotowość trybu offline; następnie sprawdź jego działanie bez internetu. System może usunąć dane witryny, dlatego zapisuj pętle do Plików. Aktualizacje pobierają się przy dostępie do internetu; zapisz nagranie przed zamknięciem wszystkich okien aplikacji, aby zastosować aktualizację.</p><p id="pwaStatus" role="status">Przygotowywanie trybu offline…</p></details>
-   <details class="manual-topic"><summary>0. Dwa tryby aplikacji <span class="detail-expand"> · rozwiń opis</span><span class="detail-collapse"> · zwiń opis</span></summary><p>Wybierz panel z przycisków u góry. Program pokazuje tylko wybraną sekcję; przyciski prowadzące do innych modułów otwierają je automatycznie. Zmiana panelu nie kasuje ustawień, chwytu ani nagrania i nie zatrzymuje już działającego metronomu albo odtwarzania. Na pasku aktywności można wrócić do modułu lub zatrzymać dźwięk i nagrywanie. Tuner wyłącza mikrofon, gdy przejdziesz do innego panelu. Opisy rozwijasz samodzielnie; obowiązkowe ostrzeżenia i wyniki pozostają widoczne.</p></details>
+   <details class="manual-topic"><summary>0. Nawigacja po panelach <span class="detail-expand"> · rozwiń opis</span><span class="detail-collapse"> · zwiń opis</span></summary><p>Wybierz panel z przycisków u góry. Program pokazuje tylko wybraną sekcję; przyciski prowadzące do innych modułów otwierają je automatycznie. Zmiana panelu nie kasuje ustawień, chwytu ani nagrania i nie zatrzymuje już działającego metronomu albo odtwarzania. Na pasku aktywności można wrócić do modułu lub zatrzymać dźwięk i nagrywanie. Tuner wyłącza mikrofon, gdy przejdziesz do innego panelu. Opisy rozwijasz samodzielnie; obowiązkowe ostrzeżenia i wyniki pozostają widoczne.</p></details>
    <details class="manual-topic"><summary>1. Koło kwintowe <span class="detail-expand"> · rozwiń opis</span><span class="detail-collapse"> · zwiń opis</span></summary><p>Dotknij sektora dur lub moll (lub wybierz z listy). Kolory oznaczają rodzinę akordów, a lista pokazuje siedem akordów diatonicznych. Kliknij akord, aby poznać jego skład i funkcję. Przycisk „Pokaż chwyt” otwiera słownik.</p></details>
    <details class="manual-topic"><summary>2. Odsłuch <span class="detail-expand"> · rozwiń opis</span><span class="detail-collapse"> · zwiń opis</span></summary><p>Na górze włącz dźwięk i ustaw głośność. Wybierz brzmienie: symulacja gitary akustycznej albo czysty ton. Kliknięcie akordu lub dźwięku na gryfie odtwarza pojedynczy, wybrany dźwięk lub akord. Odsłuch jest domyślnie wyłączony.</p></details>
    <details class="manual-topic"><summary>3. Style muzyczne <span class="detail-expand"> · rozwiń opis</span><span class="detail-collapse"> · zwiń opis</span></summary><p>Wybierz jazz lub blues-rock, tonację i schemat. Kliknij akord, by zobaczyć jego chwyt; „Pokaż skalę na gryfie” wyświetla materiał dla wybranego akordu. Schematy są ćwiczeniami tradycyjnej harmonii bez gotowych melodii i podkładu.</p></details>
@@ -525,7 +562,7 @@ if(globalThis.location?.origin==="https://guitar-auth-test.maxus00labs.pl"&&glob
    </ul><p>Jeśli odsłuch nie działa, najpierw włącz go przyciskiem, sprawdź głośność i upewnij się, że plik otwarto z obsługą JavaScript oraz Web Audio.</p></details>
    <details class="manual-topic"><summary>12. Mikrofon na iPadzie i iPhonie <span class="detail-expand"> · rozwiń opis</span><span class="detail-collapse"> · zwiń opis</span></summary><p>Podgląd pliku może nie udostępniać mikrofonu, choć odtwarza dźwięk. HTML nie może nadać sobie uprawnień aplikacji. Jeśli czytnik widnieje w Ustawienia → Prywatność i ochrona → Mikrofon, zezwól tylko tej aplikacji. Jeśli nie widnieje lub nadal nie działa, skorzystaj z Safari i adresu HTTPS lub localhost. Nie wyłączaj zabezpieczeń urządzenia.</p><p><strong>iPad bez publikowania:</strong> utwórz oddzielny folder w Plikach zawierający wyłącznie kopię HTML. Lokalny serwer może udostępnić ten folder pod adresem localhost, a Safari otworzyć go obok aplikacji serwera w widoku dwóch okien. Wybieraj adres localhost, nie adres IP sieci Wi-Fi; nie udostępniaj całego iCloud ani katalogu nagrań. Zatrzymaj serwer po ćwiczeniach. Test na fizycznym iPadzie jest potrzebny, aby potwierdzić dostęp.</p><p><strong>Awaryjnie:</strong> w Dyktafonie nagraj trzy powtórzenia tej samej frazy. Zakończ nagranie, wybierz Udostępnij → Zachowaj w Plikach. W looperze ustaw właściwe metrum, tempo i liczbę taktów, a następnie „Wczytaj nagranie” (nie „Wczytaj gotową pętlę”). Program spróbuje sam znaleźć jeden cykl. Nie usuwaj oryginału.</p></details>
   </div>
-  <div class="manual-change"><strong>Aktualizacja 31.0.4 TEST:</strong> Moje konto widoczne u góry, panele w przyciskach, Tuner na pierwszym miejscu, bez samoczynnego uruchamiania mikrofonu.  trwała lokalna kartoteka instrumentów, czytelny import, Kosz oraz instrukcja AI. Logowanie i synchronizacja w prywatnym środowisku wymagają odrębnej zaakceptowanej konfiguracji. Zachowuj kopie JSON i nagrania WAV osobno. Sekcja Prywatność i pamięć urządzenia objaśnia zapis i użycie mikrofonu. <strong>Aktualizacja v23:</strong> samouczek filmowy na pierwsze uruchomienie i w instrukcji. Bez automatycznego odtwarzania i bez zmian zapisów. <strong>Aktualizacja v22:</strong> tuner stabilizuje wskazanie i rozróżnia słaby sygnał, szum i zanik dźwięku. Ostatni pomiar pozostaje przez chwilę oznaczony jako nieaktualny; strojenie wykonuj tylko przy aktualnym pomiarze. Dostępne są trzy czułości i wybór struny. Mikrofon analizowany lokalnie, bez zapisu. Looper ma opcjonalną redukcję stałego szumu i dudnienia, z pomiarem tła podczas odliczania oraz wyborem oryginału lub wersji po redukcji w odsłuchu i eksporcie WAV. <strong>Aktualizacja v20:</strong> metronom kontroluje stan i postęp zegara audio, uruchamia klik po ponownym starcie i oferuje przycisk „Przywróć klik”. W v19: tuner używa wspólnego dostępu do mikrofonu z looperem, miernik wskazuje obecność sygnału niezależnie od rozpoznania struny, a uruchomienie analizy po zgodzie na mikrofon jest ponawiane. W v18: bezpośrednie przeciąganie znaczników P/K na przebiegu, pola czasu przyjazne klawiaturze i zwarty panel odliczania/nagrywania. W v17: niezależna regulacja głośności pętli do 1600% (z limitem szczytów), metronomu do 250% i opcjonalny zapis WAV z ustawioną głośnością. Nagrywanie, zapis i import v16 potwierdzone na rzeczywistym iPadzie w Safari przez a-Shell. W v16: test dostępu do mikrofonu bez zapisu, rozróżnienie blokady czytnika, uprawnień i braku obsługi nagrywania. Instrukcja lokalnego uruchomienia w Safari. W v15: dwa widoki (kompaktowy i pełny), szybki wybór sekcji, rozwijane objaśnienia i globalny pasek aktywnych ćwiczeń. Zachowano rozpoznawanie chwytów v14 i tuner v13. Zachowano zapis nazwanych pętli WAV i konfiguracji podkładów JSON z v12. Generowanie gotowego dźwięku podkładu pozostaje niedostępne. Instrukcja jest integralną częścią aplikacji i podlega aktualizacji przy rozbudowie programu.</div>
+  <div class="manual-change"><strong>Aktualizacja 31.0.5 TEST:</strong> Moje konto widoczne u góry, panele w przyciskach, Tuner na pierwszym miejscu, bez samoczynnego uruchamiania mikrofonu.  trwała lokalna kartoteka instrumentów, czytelny import, Kosz oraz instrukcja AI. Logowanie i synchronizacja w prywatnym środowisku wymagają odrębnej zaakceptowanej konfiguracji. Zachowuj kopie JSON i nagrania WAV osobno. Sekcja Prywatność i pamięć urządzenia objaśnia zapis i użycie mikrofonu. <strong>Aktualizacja v23:</strong> samouczek filmowy na pierwsze uruchomienie i w instrukcji. Bez automatycznego odtwarzania i bez zmian zapisów. <strong>Aktualizacja v22:</strong> tuner stabilizuje wskazanie i rozróżnia słaby sygnał, szum i zanik dźwięku. Ostatni pomiar pozostaje przez chwilę oznaczony jako nieaktualny; strojenie wykonuj tylko przy aktualnym pomiarze. Dostępne są trzy czułości i wybór struny. Mikrofon analizowany lokalnie, bez zapisu. Looper ma opcjonalną redukcję stałego szumu i dudnienia, z pomiarem tła podczas odliczania oraz wyborem oryginału lub wersji po redukcji w odsłuchu i eksporcie WAV. <strong>Aktualizacja v20:</strong> metronom kontroluje stan i postęp zegara audio, uruchamia klik po ponownym starcie i oferuje przycisk „Przywróć klik”. W v19: tuner używa wspólnego dostępu do mikrofonu z looperem, miernik wskazuje obecność sygnału niezależnie od rozpoznania struny, a uruchomienie analizy po zgodzie na mikrofon jest ponawiane. W v18: bezpośrednie przeciąganie znaczników P/K na przebiegu, pola czasu przyjazne klawiaturze i zwarty panel odliczania/nagrywania. W v17: niezależna regulacja głośności pętli do 1600% (z limitem szczytów), metronomu do 250% i opcjonalny zapis WAV z ustawioną głośnością. Nagrywanie, zapis i import v16 potwierdzone na rzeczywistym iPadzie w Safari przez a-Shell. W v16: test dostępu do mikrofonu bez zapisu, rozróżnienie blokady czytnika, uprawnień i braku obsługi nagrywania. Instrukcja lokalnego uruchomienia w Safari. W v15: dwa widoki (kompaktowy i pełny), szybki wybór sekcji, rozwijane objaśnienia i globalny pasek aktywnych ćwiczeń. Zachowano rozpoznawanie chwytów v14 i tuner v13. Zachowano zapis nazwanych pętli WAV i konfiguracji podkładów JSON z v12. Generowanie gotowego dźwięku podkładu pozostaje niedostępne. Instrukcja jest integralną częścią aplikacji i podlega aktualizacji przy rozbudowie programu.</div>
   <details data-instructions-sender="guitar" class="instructions-connector"><summary>Sprawdź w instrukcjach · TEST</summary>
 <p>Wpisz tylko publiczne dane techniczne. Nie wpisuj numeru seryjnego, adresu, faktury, przepisu, nagrania, położenia ani danych prywatnych. Zapytanie nie odczytuje żadnych danych z tej aplikacji.</p>
 <form><label>Marka<input name="manufacturer" maxlength="80" autocomplete="off"></label><label>Model<input name="model" maxlength="80" autocomplete="off"></label><label>Temat / pytanie techniczne<input name="topic" maxlength="180" autocomplete="off"></label><div class="instructions-actions"><button type="submit" data-primary>Przygotuj zapytanie</button><button type="button" data-reset>Wyczyść</button></div></form>
@@ -715,12 +752,13 @@ if(globalThis.location?.origin==="https://guitar-auth-test.maxus00labs.pl"&&glob
    <p id="tunerDirection" class="tuner-direction">Uruchom tuner i zagraj jedną strunę.</p>
   </div>
   <div class="tuner-targets">
-   <button id="tunerAuto" type="button" aria-pressed="true">Automatyczny wybór struny</button>
+   <div class="row tuner-actions"><button type="button" id="tunerStart">Uruchom tuner</button><button type="button" id="tunerStop" disabled>Zatrzymaj tuner</button></div>
    <div id="tunerStrings" class="tuner-strings" aria-label="Wybierz strunę: od najgrubszej do najcieńszej"></div>
+   <button id="tunerAuto" type="button" aria-pressed="true">Automatyczny wybór struny</button>
    <p id="tunerWarning" class="tuner-warning" hidden></p>
   </div>
  </div>
- <div class="row tuner-actions"><button type="button" id="tunerStart">Uruchom tuner</button><button type="button" id="tunerStop" disabled>Zatrzymaj tuner</button></div>
+ 
  <p class="subtext">Mikrofon działa po Twojej zgodzie. Tuner analizuje dźwięk w przeglądarce, nie nagrywa go do pliku ani nie wysyła próbek na serwer.</p><p id="tunerMicHint" class="subtext">Sprawdź dostęp do mikrofonu.</p>
  <div class="tuner-signal"><label for="tunerSignal">Sygnał wejściowy</label><meter id="tunerSignal" min="0" max="100" value="0">0</meter><span id="tunerSignalText" class="subtext">Mikrofon wyłączony.</span></div>
  <p id="tunerStatus" role="status" class="subtext">Tuner wyłączony. Mikrofon jest używany tylko podczas strojenia.</p>
@@ -2773,7 +2811,7 @@ const WORKSPACE_MODULES=Object.freeze({
 });
 let workspaceMode='compact',workspaceLegacyValue='compact',workspaceModule='tuner',workspaceReady=false;
 const PRO_KEY='maxus00labs:guitar31-auth-stage:kq.pro.v1';let proEnabled=false;
-function syncPro(){document.body.dataset.pro=String(proEnabled);$('proToggle').setAttribute('aria-pressed',String(proEnabled));$('proToggle').textContent=proEnabled?'Pro: wł.':'Pro: wył.';$('proStatus').textContent=proEnabled?'Dodatkowe regulacje widoczne. Tryb bezpłatny.':'Wszystkie moduły dostępne; dodatkowe regulacje ukryte.';const active=$('loopDenoise').checked;$('proDenoise').toggleAttribute('data-pro-active',active);const changed=!$('loopAutoStop').checked||!$('loopAutoPlay').checked||!$('loopSmooth').checked;$('proLoopChecks').toggleAttribute('data-pro-active',changed);}
+function syncPro(){document.body.dataset.pro=String(proEnabled);$('proToggle').setAttribute('aria-pressed',String(proEnabled));$('proToggle').textContent=proEnabled?'Pro: wł.':'Pro: wył.';$('proStatus').textContent=proEnabled?'TRYB PRO — dodatkowe regulacje (bezpłatne)':'TRYB STANDARDOWY — podstawowe opcje';const active=$('loopDenoise').checked;$('proDenoise').toggleAttribute('data-pro-active',active);const changed=!$('loopAutoStop').checked||!$('loopAutoPlay').checked||!$('loopSmooth').checked;$('proLoopChecks').toggleAttribute('data-pro-active',changed);}
 // Silent renderer of user-provided six-line text, no fetching, playback, persistence or evaluation.
 let tabLines=[];
 function tabParse(raw){if(typeof raw!=='string'||raw.length>12000)throw Error('Maksymalnie 12 000 znaków.');if(/\t/.test(raw))throw Error('Zastąp tabulatory spacjami, aby zachować wyrównanie.');const lines=raw.replace(/\r\n?/g,'\n').split('\n').filter(l=>l.trim()!=='');if(lines.length!==6||lines.some(l=>l.length<1||l.length>2000))throw Error('Podaj dokładnie sześć niepustych linii, każda maksymalnie 2000 znaków.');return lines;}
@@ -2844,7 +2882,7 @@ function initWorkspace(){
  $('workspaceStop').onclick=stopWorkspaceActivity;
  $('workspaceReturn').onclick=()=>{const entries=workspaceActivityEntries();if(entries.length)navigateWorkspace(entries[0].id);};
  for(const a of document.querySelectorAll('a[href^="#"]')){
-  a.onclick=event=>{const target=a.getAttribute('href').slice(1);if(target==='manual'||workspaceKnown(target)){event.preventDefault();navigateWorkspace(target);}};
+  a.onclick=event=>{const target=a.getAttribute('href').slice(1);if(target==='manual'||workspaceKnown(target)){event.preventDefault();navigateWorkspace(target,!a.closest('#workspaceNav'));}};
  }
  let mode='compact';
  try{if(typeof localStorage!=='undefined'){const stored=localStorage.getItem('maxus00labs:guitar31-auth-stage:kq.workspace.view.v1');if(stored==='full'||stored==='compact')mode=stored;}}catch(_){}
@@ -3478,6 +3516,11 @@ function initGuitarAccounts(){
  $('guitarInbox').onclick=()=>{guitarAccountSetOpen(true);Promise.resolve(guitarSyncController?.openInbox?.()).catch(err=>guitarAccountNotice(err.message));};
  $('guitarGuestImport').onclick=()=>{ guitarAccountSetOpen(true); if(typeof guitarSyncController?.openGuestImport==='function')Promise.resolve(guitarSyncController.openGuestImport()).catch(err=>guitarAccountNotice(err.message));else guitarScrollTo($('guitarAccountMenu'));};
  window.GuitarAccountsBridge=guitarBuildBridge();
+ window.GuitarPrepareReload=()=>{
+  if(!guitarPersistenceReady||guitarWriteBlocked||guitarStoreWarning||guitarMediaBusy()||guitarBridgeBusy())return false;
+  const sync=guitarSyncController?.getSyncStatus?.();if(sync&&(['offline','error','conflict','migration','pending'].includes(sync.mode)||sync.pendingCount>0||sync.conflictCount>0))return false;
+  try{guitarCaptureAndPersistPrefs();guitarSaveDraft();const after=guitarSyncController?.getSyncStatus?.();return !guitarWriteBlocked&&!guitarStoreWarning&&!guitarDeferredPrefs&&guitarFingerprint(guitarCapturePrefs())===guitarFingerprint(guitarPrefsBaseline)&&!(after&&(['offline','error','conflict','migration','pending'].includes(after.mode)||after.pendingCount>0||after.conflictCount>0));}catch(_){return false;}
+ };
  // Initial local guest load never sees another account's records.
  guitarSetScope(null);
  // Optional legacy API used only for portable, manually requested backups.
@@ -3579,25 +3622,33 @@ initApplication();
 <script>if(globalThis.location?.origin!=="https://guitar-auth-test.maxus00labs.pl"||globalThis.location?.pathname!=="/")throw new Error("Nieprawidłowy adres programu. Otwórz wyłącznie zatwierdzony adres HTTPS TESTU.");
 
 (function registerOfflineApp(){
- const status=document.getElementById('pwaStatus');
- if(!window.isSecureContext||!('serviceWorker' in navigator)){
-  status.textContent='Tryb offline niedostępny w tej przeglądarce.';return;
- }
- const ready=()=>{
-  if(navigator.serviceWorker.controller)status.textContent='Gotowa do otwarcia offline. Aktualizacje po zamknięciu i ponownym otwarciu aplikacji.';
+ const status=document.getElementById('pwaStatus'),box=document.getElementById('guitarAppUpdate'),notice=document.getElementById('guitarAppUpdateStatus'),check=document.getElementById('guitarAppUpdateCheck'),reload=document.getElementById('guitarAppUpdateReload');
+ const show=(text,reveal=true)=>{notice.textContent=text;status.textContent=text;box.hidden=!reveal;};
+ if(!window.isSecureContext||!('serviceWorker' in navigator)){show('Aktualizacje offline niedostępne w tej przeglądarce.');return;}
+ const sw=navigator.serviceWorker;let registration=null,checking=false,readyToRefresh=false,pendingWorker=null,refreshing=false,previousController=sw.controller;
+ const hasWaiting=()=>!!registration?.waiting||!!(pendingWorker&&pendingWorker.state==='installed'&&sw.controller);
+ const waiting=()=>{readyToRefresh=false;reload.hidden=true;show('Nowa wersja czeka. Zapisz nagrania i zmiany, zamknij wszystkie karty oraz okna Moja Gitara, a potem otwórz aplikację ponownie. Nie usuwaj danych.');};
+ const inspect=()=>{
+  if(hasWaiting()){waiting();return;}
+  if(registration?.installing){reload.hidden=true;show('Pobieranie i sprawdzanie aktualizacji…');return;}
+  if(readyToRefresh){reload.hidden=false;show('Nowa wersja aktywna. Zapisz pracę i wybierz „Odśwież po zapisaniu”.');return;}
+  reload.hidden=true;show(sw.controller?'Brak oczekującej aktualizacji.':'Przygotowywanie trybu offline.',checking||!sw.controller);
  };
- navigator.serviceWorker.addEventListener('controllerchange',ready);
- navigator.serviceWorker.register('./sw.js',{scope:'./',updateViaCache:'none'}).then(registration=>{
-  ready();
-  if(registration.waiting)status.textContent='Nowa wersja czeka. Zapisz nagranie, zamknij wszystkie okna aplikacji i otwórz ponownie.';
-  registration.addEventListener('updatefound',()=>{
-   const worker=registration.installing;if(!worker)return;
-   worker.addEventListener('statechange',()=>{
-    if(worker.state==='installed'&&navigator.serviceWorker.controller)status.textContent='Nowa wersja czeka. Zapisz nagranie, zamknij wszystkie okna aplikacji i otwórz ponownie.';
-    if(worker.state==='redundant'&&!navigator.serviceWorker.controller)status.textContent='Nie udało się przygotować trybu offline. Otwórz ponownie przy dostępie do internetu.';
-   });
-  });
- }).catch(()=>{status.textContent='Nie udało się przygotować trybu offline. Strona działa przez internet.';});
+ const watch=worker=>{if(!worker)return;worker.addEventListener('statechange',()=>{
+  if(worker.state==='installed'&&sw.controller){pendingWorker=worker;waiting();return;}
+  if(worker.state==='activated'&&pendingWorker===worker)pendingWorker=null;
+  if(worker.state==='redundant'){if(pendingWorker===worker)pendingWorker=null;show('Nie udało się przygotować aktualizacji. Nie usuwaj danych. Spróbuj później.');reload.hidden=true;return;}
+  inspect();
+ });};
+ sw.addEventListener('controllerchange',()=>{const current=sw.controller;readyToRefresh=!!(previousController&&current&&previousController!==current);previousController=current;if(current===pendingWorker||pendingWorker?.state==='activated')pendingWorker=null;inspect();});
+ check.addEventListener('click',async()=>{if(!registration||checking)return;checking=true;check.disabled=true;show('Sprawdzam aktualizację…');try{await registration.update();inspect();}catch(_){if(hasWaiting())waiting();else show('Nie udało się sprawdzić aktualizacji. Sprawdź połączenie z internetem. Dane zachowano.');}finally{checking=false;check.disabled=false;}});
+ reload.addEventListener('click',()=>{
+  if(refreshing)return;if(!registration||hasWaiting()){waiting();return;}if(!readyToRefresh)return;
+  if(!window.confirm('Odświeżyć aplikację? Upewnij się, że nagrania WAV i zmiany są zapisane. Nie usuniemy danych.'))return;
+  if(typeof window.GuitarPrepareReload!=='function'||!window.GuitarPrepareReload()){show('Najpierw zapisz zmiany, zakończ ćwiczenia i wyeksportuj/usuń bieżącą pętlę WAV. Sprawdź też synchronizację. Nie odświeżono aplikacji.');return;}
+  refreshing=true;reload.disabled=true;window.location.reload();
+ });
+ sw.register('./sw.js',{scope:'./',updateViaCache:'none'}).then(reg=>{registration=reg;check.disabled=false;inspect();watch(reg.installing);reg.addEventListener('updatefound',()=>{watch(reg.installing);inspect();});}).catch(()=>{show('Nie udało się przygotować trybu offline. Strona działa przez internet; dane nie zostały usunięte.');});
 })();
 
 </script><script src="./contract.js"></script><script src="./instructions-connector.js"></script></body></html>
