@@ -1,13 +1,13 @@
 if(globalThis.location?.origin!=="https://guitar-auth-test.maxus00labs.pl"||globalThis.location?.pathname!=="/")throw new Error("Nieprawidłowy adres programu. Otwórz zatwierdzony adres HTTPS.");
-import {accountsConfig} from './accounts-config.mjs?v=guitar-31.0.0-https-auth-stage-r5-enabled-r1';
-import {mountHobbyAccounts} from './accounts-v2.mjs?v=guitar-31.0.0-https-auth-stage-r5-enabled-r1';
+import {accountsConfig} from './accounts-config.mjs?v=guitar-31.0.2-ui-harmonized-TEST';
+import {mountHobbyAccounts} from './accounts-v2.mjs?v=guitar-31.0.2-ui-harmonized-TEST';
 const root=document.getElementById('guitarSharedAccountRoot');
 const callback=/[?&](?:code|error|error_code)=/.test(location.search);
 const implicitToken=/(?:^#|&)(?:access_token|refresh_token|token_type)=/.test(location.hash);
 if(callback)document.getElementById('guitarAccountMenu').open=true;
 async function loadSDK(){
  if(!accountsConfig.enabled)return undefined;
- const src=new URL('./vendor/supabase-2.121.0.js?v=guitar-31.0.0-https-auth-stage-r5-enabled-r1',import.meta.url);
+ const src=new URL('./vendor/supabase-2.121.0.js?v=guitar-31.0.2-ui-harmonized-TEST',import.meta.url);
  if(src.origin!==location.origin)throw Error('Moduł logowania musi pochodzić z tej aplikacji.');
  const script=document.createElement('script');script.src=src.href;
  script.integrity='sha256-TsO36HseQcOxHmL/OloGa7jzXMGKnwbql+A+1YlSt4I=';
@@ -24,4 +24,4 @@ try{
  root.replaceChildren();
  const controller=mountHobbyAccounts({mount:root,config:accountsConfig,app:'guitar',bridge,createClient});
  bridge.setController(controller);
-}catch(_){if(root)root.textContent='Gość — moduł kont chwilowo niedostępny lub niepotwierdzony powrót z logowania. Kartoteka i narzędzia działają lokalnie. Dane nie zostały przesłane.';}
+}catch(_){if(root){const h=document.createElement('h2'),p=document.createElement('p');h.textContent='Moje konto';p.setAttribute('role','status');p.textContent='Gość — moduł kont chwilowo niedostępny lub niepotwierdzony powrót z logowania. Kartoteka i narzędzia działają lokalnie. Dane nie zostały przesłane.';root.replaceChildren(h,p);}}
