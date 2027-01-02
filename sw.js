@@ -2,9 +2,9 @@ if(self.registration.scope!=="https://guitar-auth-test.maxus00labs.pl/")throw ne
 /* Public static assets only. Integrity-checked release; never cache account records or auth traffic. */
 const ROOT=new URL(self.registration.scope);
 const PREFIX='kq-static:'+ROOT.href+':';
-const CACHE=PREFIX+"guitar-31.0.5-header-update-TEST";
+const CACHE=PREFIX+"guitar-31.0.6-brand-spacing-metronome-TEST";
 const FILES={
-  "index.html": "4eda8d43da83f59efa699df0ce82274ce4facb4183bad828c9466be0007c57ad",
+  "index.html": "124ba6ee682f0ffbef5f3e421ae4bb943e7e93815032773e6bed304b9a25c26a",
   "contract.js": "cdb9a97446d1f8f7008d9d15e9689a33c6226fda2cfac139f6faf86578937ade",
   "instructions-connector.js": "7235bbf713bdcbfc11d19f940f08b383bf285aeed7043e65b0fedfe726666e94",
   "instructions-connector.css": "7589eae13c1d208bfd44b6f8d923207d7caa1371e1e4641b2d165d5c9970ed71",
@@ -15,7 +15,7 @@ const FILES={
   "accounts-config.mjs?v=guitar-31.0.4-grouped-account-TEST": "31cb9e5009d2a11ca8587fb355cd3c910dd80fd8d74d0b685ba6e39e20467fe4",
   "accounts-v2.mjs?v=guitar-31.0.4-grouped-account-TEST": "96c74c774ad120e8556274c69d2c60afe211070b274aa35cb13ebbf6ddf99e9a",
   "accounts-v2.css?v=guitar-31.0.4-grouped-account-TEST": "6ab3076999d2fdd34dc78d55510b0f800b946ad8426c89e9cf5bd9f2e2b017c1",
-  "ai-guide.md": "5e531ee9538738a25c0e65428021c1b19b35cc9fe4328fb874b8d9700c774844",
+  "ai-guide.md": "b9e0fce0e7412c3e3c4a18af97caee94eff7265fae8568fcac3a682a132d2f3c",
   "guitar-ai-import.schema.json": "f5f1624c110f0d67e95441534c460397aff6bf3c5ecf1c7ef4bc1bdd4b945885",
   "guitar-ai-example.json": "eaa1f0251ef887c6760eb1772e93b081360a8eee3f4ec4fe5fb5d3befdaf431a",
   "vendor/supabase-2.121.0.js?v=guitar-31.0.4-grouped-account-TEST": "4ec3b7e87b1e41c3b11e62ff3a5a066bb8f35cc18a9f06ea97e03ed58952b782",
