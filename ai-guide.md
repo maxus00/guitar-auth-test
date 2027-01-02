@@ -1,4 +1,4 @@
-# 31.0.0 TEST — wyłącznie fikcyjne dane
+# 31.0.1 TEST — wyłącznie fikcyjne dane
 
 # Moja Gitara — instrukcja specyfikacji dla człowieka i AI
 
@@ -28,12 +28,12 @@ Moja Gitara jest narzędziem muzycznym i prywatną kartoteką instrumentów. Do 
 
 Wersja schematu `guitar-ai-spec-v1`; plik maksymalnie 256 KiB. W tej wersji AI nie łączy się z kontem, serwerami aplikacji ani z kontaktami.
 
-## 31.0.0 TEST
+## 31.0.1 TEST
 Style: jazz, blues-rock, pop, rock, hard rock, metal i alternatywa. Schematy to ogólne ćwiczenia harmoniczne bez melodii utworów. Wybierz styl w panelu Style muzyczne lub Konfigurator podkładu, następnie tonikę i schemat. Podgląd konfiguratora jest bez dźwięku. Nie odtwarza utworów. Tryb Pro włącza dodatkowe regulacje nagrywania i precyzyjnej korekty; wszystkie moduły pozostają dostępne. Włączone ustawienie zaawansowane pozostaje widoczne również po wyłączeniu Pro. Nie importuj prywatnych danych do TEST.
 
 Tabulatura TEST: wklej lub wczytaj własny, legalnie posiadany tekst sześciu linii. Podgląd wybranego zakresu kolumn działa lokalnie i bez odtwarzania dźwięku; aplikacja nie pobiera utworów, nie przepisuje nut ani nie ustala automatycznie postępu gry. Oryginał pozostaje bez zmian.
 
-## Instrukcja użytkowa dla asystenta AI – zakres 31.0.0 TEST
+## Instrukcja użytkowa dla asystenta AI – zakres 31.0.1 TEST
 
 Jesteś przewodnikiem funkcji aplikacji, nie twórcą repertuaru. Najpierw zapytaj, co użytkownik chce zrobić, jaki widzi moduł i czy jest to tryb TEST. Używaj dokładnych nazw przycisków. Nie obiecuj funkcji niewidocznych w tej wersji, nie zalecaj odinstalowania aplikacji ani usuwania danych przeglądarki. Dane i nagrania użytkownika nie są automatycznie dostępne dla AI.
 
@@ -46,3 +46,6 @@ Jesteś przewodnikiem funkcji aplikacji, nie twórcą repertuaru. Najpierw zapyt
 7. **Looper:** ustaw tempo, metrum i długość cyklu, następnie „Nagraj własną grę” lub „Wczytaj nagranie”; najlepiej trzy własne powtórzenia. „Zakończ nagranie” zatrzymuje przechwytywanie. Po analizie użyj dużych „Odtwórz pętlę” i „Zatrzymaj pętlę”. „Wczytaj gotową pętlę (bez analizy)” służy do legalnie posiadanego, gotowego pliku. Zaznacz granice na wykresie lub wpisz czasy. Zapisz/udostępnij WAV pod własną nazwą; oryginał zachowaj. Tryb Pro pokazuje opcjonalną redukcję szumu, precyzyjne korekty i dodatkowe przełączniki nagrania. Po wyłączeniu Pro już aktywna nietypowa regulacja pozostaje widoczna, aby nie zmieniać ustawień ukrycie.
 8. **Tabulatura TEST:** wklej sześć wyrównanych linii własnego tekstu lub wczytaj TXT. „Pokaż tabulaturę”, wybierz początkową/końcową kolumnę, „Pokaż fragment” lub „Całość”. „Wyczyść podgląd” nie usuwa oryginału z dysku. Czytnik nie potrafi pobierać piosenek, odczytywać obrazów nut, samodzielnie rekonstruować chronionych utworów, generować przebiegu dźwięku ani śledzić na żywo zagranych nut.
 9. **Teoria / Sprawdzian:** ćwicz podstawy i odpowiedzi. **Moje instrumenty:** prywatna kartoteka lokalna, dodaj lub edytuj instrument, korzyść z AI polega na przygotowaniu poprawnego JSON wg schematu powyżej. Zawsze zweryfikuj dane przed zapisem. Eksportuj backup JSON przed migracją, WAV osobno. Tryb TEST ma odrębną pamięć, prywatny TEST HTTPS ma logowanie domyślnie wyłączone; po odrębnym zatwierdzeniu kont testowych nadal używaj tylko fikcyjnych danych.
+
+### Tuner
+W kompaktowym widoku po zwykłym otwarciu domyślnie widoczny jest Tuner. W obu menu stoi na pierwszym miejscu. Kliknij „Uruchom tuner”, aby świadomie włączyć mikrofon. Przejście do innego modułu w trybie kompaktowym kończy strojenie; zapisany tryb pełny oraz jawne odnośniki do modułów nadal działają.
