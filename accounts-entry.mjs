@@ -1,6 +1,6 @@
 if(globalThis.location?.origin!=="https://guitar-auth-test.maxus00labs.pl"||globalThis.location?.pathname!=="/")throw new Error("Nieprawidłowy adres programu. Otwórz zatwierdzony adres HTTPS.");
 import {accountsConfig} from './accounts-config.mjs?v=guitar-31.0.4-grouped-account-TEST';
-import {mountHobbyAccounts} from './accounts-v2.mjs?v=guitar-31.0.4-grouped-account-TEST';
+import {mountHobbyAccounts} from './accounts-v2.mjs?v=guitar-31.0.9-friendly-files-TEST';
 const root=document.getElementById('guitarSharedAccountRoot');
 const callback=/[?&](?:code|error|error_code)=/.test(location.search);
 const implicitToken=/(?:^#|&)(?:access_token|refresh_token|token_type)=/.test(location.hash);

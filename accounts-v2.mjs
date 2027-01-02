@@ -310,10 +310,15 @@ export function mountHobbyAccounts({app,mount,config,createClient,bridge,storage
   // separate explicit action, possible even if cloud erasure happened elsewhere.
   sync.leave();profile=null;termsVerified=false;privacyPending=null;erasedIdentity={uid,epoch,receipt:r};sessionState='erased';clearPanel();render();openPrivacy();
  }
+ function privacyCopyButton(parent,fn){
+  const guitar=app==='guitar',b=button(parent,guitar?'Pobierz kopię kartoteki i ustawień':'Pobierz kopię tej aplikacji',fn);
+  if(guitar){const note=el('p','Format kopii: .json (kartoteka i ustawienia; bez nagrań i odnośników do tabulatur).',{id:'hobbyGuitarPrivacyCopyFormat','class':'file-format-note'});b.setAttribute('aria-describedby',note.id);parent.append(note);}
+  return b;
+ }
  function localPurgePanel(p,uid=null){const isGuest=uid===null;
   if(typeof bridge.eraseLocalScope!=='function'){p.body.append(el('p','Program nie obsługuje jeszcze bezpiecznego wyczyszczenia tej kopii. Użyj ustawień pamięci witryny po zabezpieczeniu potrzebnych danych. Uwaga: może to również usunąć inne dane pod tym samym adresem.'));return;}
   p.body.append(el('h4',isGuest?'Dane gościa na tym urządzeniu':'Lokalna kopia usuniętego konta'),el('p',isGuest?'Usuń własne dane gościa i jego wewnętrzne kopie odzyskiwania w tej aplikacji. Inne aplikacje, konta oraz pobrane wcześniej pliki pozostaną bez zmian.':'Usuń lokalny zapis tego konta w bieżącej aplikacji, w tym wewnętrzne kopie odzyskiwania i kolejkę synchronizacji. Dane gościa, inne konta i pobrane pliki nie zostaną usunięte. Inne urządzenia trzeba wyczyścić osobno.'),el('p','Przed usunięciem zamknij inne karty tej aplikacji. Nie można zdalnie wyczyścić plików zapisanych w systemie ani pamięci starszych wersji.'));
-  if(isGuest&&typeof bridge.exportPrivacyCopy==='function')button(p.body,'Pobierz kopię tej aplikacji',async()=>{if(profile||erasedIdentity||screen!==p.id)throw lost();await bridge.exportPrivacyCopy();return 'Rozpoczęto pobieranie kopii. Sprawdź zapis w Plikach/Pobranych. Kopia nie została wysłana na serwer.';});
+  if(isGuest&&typeof bridge.exportPrivacyCopy==='function')privacyCopyButton(p.body,async()=>{if(profile||erasedIdentity||screen!==p.id)throw lost();await bridge.exportPrivacyCopy();return 'Rozpoczęto pobieranie kopii. Sprawdź zapis w Plikach/Pobranych. Kopia nie została wysłana na serwer.';});
   else if(!isGuest)p.body.append(el('p','Po zamknięciu konta jego widok nie jest już dostępny. Jeśli potrzebujesz odzyskania zachowanej kopii przed wyczyszczeniem, nie wykonuj tego kroku i skontaktuj się z operatorem.'));
   const phrase=field(p.body,'Wpisz dokładnie '+LOCAL_ERASURE_PHRASE,{placeholder:LOCAL_ERASURE_PHRASE});const action=button(p.body,'Usuń lokalną kopię trwale',async()=>{
    if(screen!==p.id||phrase.value!==LOCAL_ERASURE_PHRASE)throw Error('Potwierdź dokładną frazę usunięcia.');
@@ -333,7 +338,7 @@ export function mountHobbyAccounts({app,mount,config,createClient,bridge,storage
   }
   if(!profile){localPurgePanel(p);return;}
   p.body.append(el('p','Zabezpiecz potrzebne dane przed usunięciem. Kopia dotyczy tej aplikacji na tym urządzeniu, nie zawiera wszystkich poprzednich wersji przechowywanych na serwerze. Z innych urządzeń i aplikacji pobierz osobne kopie. Nagrania WAV i osobne pliki wymagają osobnego zapisu.'));
-  if(bridge.exportPrivacyCopy)button(p.body,'Pobierz kopię tej aplikacji',async()=>{if(!active(p.id,p.uid))throw lost();await bridge.exportPrivacyCopy();return 'Rozpoczęto pobieranie kopii. Sprawdź zapis w Plikach/Pobranych.';});
+  if(bridge.exportPrivacyCopy)privacyCopyButton(p.body,async()=>{if(!active(p.id,p.uid))throw lost();await bridge.exportPrivacyCopy();return 'Rozpoczęto pobieranie kopii. Sprawdź zapis w Plikach/Pobranych.';});
   if(!erasureEnabled){p.body.append(el('p','Usunięcie danych z chmury i konta logowania nie jest jeszcze dostępne w tej wersji.'));return;}
   if(privacyPending){p.body.append(el('p','Poprzednie żądanie nie ma potwierdzonego wyniku. Nie usunięto lokalnej kopii ani nie wznowiono synchronizacji.'));
    button(p.body,'Sprawdź wynik na serwerze',async()=>{const uid=profile?.uid,epoch=transport.epoch,scope=privacyPending?.scope;if(!uid||!scope||!active(p.id,p.uid))throw lost();const r=validateEraseReceipt(await transport.rpc('hobby_v2_erase_status',{p_scope:scope}),scope);privacySession(uid,epoch);if(!active(p.id,p.uid))return;if(r.status==='erased'){finishCloudErasure(r,uid,epoch);return;}

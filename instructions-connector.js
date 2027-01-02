@@ -25,7 +25,7 @@ function mount(host,win,configured=RECEIVER){
  function clear(){pending=null;review.checked=false;review.disabled=true;preview.hidden=true;jsonBox.textContent="";status.textContent="";sync();}
  clear();
  const fixed=targetFor(configured);
- dest.textContent=fixed?"Skonfigurowany odbiornik TEST: "+fixed:"Odbiornik nie jest skonfigurowany. Pobierz JSON i otwórz go ręcznie w Moje Instrukcje TEST.";
+ dest.textContent=fixed?"Skonfigurowany odbiornik TEST: "+fixed:"Odbiornik nie jest skonfigurowany. Pobierz zapytanie do instrukcji (plik .json) i otwórz je ręcznie w Moje Instrukcje TEST.";
  form.addEventListener("input",clear);
  form.addEventListener("submit",event=>{event.preventDefault();clear();try{
    pending=create(source,{deviceType:devices[source],manufacturer:form.elements.namedItem("manufacturer").value,model:form.elements.namedItem("model").value,topic:form.elements.namedItem("topic").value});
@@ -34,9 +34,9 @@ function mount(host,win,configured=RECEIVER){
  review.addEventListener("change",sync);
  function checked(){return pending&&review.checked?C.serialize(pending):null;}
  save.addEventListener("click",()=>{const text=checked();if(!text)return;let url;try{
- const blob=new win.Blob([text+"\n"],{type:"application/json"});url=win.URL.createObjectURL(blob);const a=d.createElement("a");a.href=url;a.download="zapytanie-instrukcje-v1.json";a.rel="noopener noreferrer";a.click();status.textContent="Przygotowano JSON. Zapis zależy od przeglądarki.";
+ const blob=new win.Blob([text+"\n"],{type:"application/json"});url=win.URL.createObjectURL(blob);const a=d.createElement("a");a.href=url;a.download="zapytanie-instrukcje-v1.json";a.rel="noopener noreferrer";a.click();status.textContent="Przygotowano zapytanie do instrukcji. Zapis pliku zależy od przeglądarki.";
  }catch(_){status.textContent="Pobranie niedostępne. Skopiuj jawne zapytanie.";}finally{if(url)win.setTimeout(()=>win.URL.revokeObjectURL(url),1000);}});
- copy.addEventListener("click",async()=>{const text=checked();if(!text)return;try{await win.navigator.clipboard.writeText(text);status.textContent="Skopiowano wyłącznie zapytanie.";}catch(_){status.textContent="Kopiowanie niedostępne. Zaznacz jawny JSON lub pobierz plik.";}});
+ copy.addEventListener("click",async()=>{const text=checked();if(!text)return;try{await win.navigator.clipboard.writeText(text);status.textContent="Skopiowano wyłącznie zapytanie.";}catch(_){status.textContent="Kopiowanie niedostępne. Zaznacz treść zapytania lub pobierz plik zapytania.";}});
  open.addEventListener("click",()=>{if(!checked())return;const href=destination(pending,configured);if(!href)return;const a=d.createElement("a");a.href=href;a.target="_blank";a.rel="noopener noreferrer";a.referrerPolicy="no-referrer";a.click();status.textContent="Polecenie otwarcia odbiornika przekazane przeglądarce. Odbiornik wymaga osobnego potwierdzenia zapytania.";});
  reset.addEventListener("click",()=>{form.reset();clear();});
  return true;
